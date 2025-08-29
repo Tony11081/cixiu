@@ -16,49 +16,49 @@ import Link from 'next/link';
 const features = [
   {
     icon: SparklesIcon,
-    title: 'AI 智能转换',
-    description: '先进的深度学习算法，自动识别图像特征并生成高质量刺绣针法',
-    color: 'from-purple-500 to-pink-500',
-    stats: '准确率 99.8%'
+    title: 'AI-Powered Conversion',
+    description: 'Advanced deep learning algorithms automatically recognize image features and generate high-quality stitch patterns',
+    color: 'from-gray-600 to-gray-800',
+    stats: '99.8% Accuracy'
   },
   {
     icon: ClockIcon,
-    title: '极速处理',
-    description: '云端强大算力支持，复杂图案也能在30秒内完成转换',
-    color: 'from-blue-500 to-cyan-500',
-    stats: '平均 30 秒'
+    title: 'Lightning Fast',
+    description: 'Cloud-powered processing delivers complex designs converted in under 30 seconds',
+    color: 'from-gray-600 to-gray-800',
+    stats: 'Average 30s'
   },
   {
     icon: CpuChipIcon,
-    title: '智能优化',
-    description: '根据面料类型和刺绣机型自动调整参数，确保最佳效果',
-    color: 'from-green-500 to-emerald-500',
-    stats: '12+ 机型适配'
+    title: 'Smart Optimization',
+    description: 'Automatically adjusts parameters based on fabric type and machine model for optimal results',
+    color: 'from-gray-600 to-gray-800',
+    stats: '12+ Machine Types'
   },
   {
     icon: DevicePhoneMobileIcon,
-    title: '随时随地',
-    description: '支持所有设备访问，手机、平板、电脑都能使用',
-    color: 'from-orange-500 to-amber-500',
-    stats: '全平台支持'
+    title: 'Universal Access',
+    description: 'Works seamlessly across all devices - desktop, tablet, and mobile',
+    color: 'from-gray-600 to-gray-800',
+    stats: 'Cross-Platform'
   }
 ];
 
 const formats = [
-  { name: 'DST', description: 'Tajima 格式', usage: '95%' },
-  { name: 'PES', description: 'Brother 格式', usage: '90%' },
-  { name: 'EXP', description: 'Melco 格式', usage: '85%' },
-  { name: 'JEF', description: 'Janome 格式', usage: '88%' },
-  { name: 'VP3', description: 'Husqvarna 格式', usage: '82%' },
-  { name: 'XXX', description: 'Singer 格式', usage: '80%' }
+  { name: 'DST', description: 'Tajima Format', usage: '95%' },
+  { name: 'PES', description: 'Brother Format', usage: '90%' },
+  { name: 'EXP', description: 'Melco Format', usage: '85%' },
+  { name: 'JEF', description: 'Janome Format', usage: '88%' },
+  { name: 'VP3', description: 'Husqvarna Format', usage: '82%' },
+  { name: 'XXX', description: 'Singer Format', usage: '80%' }
 ];
 
 const ProcessSteps = () => {
   const steps = [
-    { title: '上传图片', description: '支持 JPG/PNG/SVG 等格式', icon: '📷' },
-    { title: 'AI 分析', description: '智能识别图案和色彩', icon: '🧠' },
-    { title: '针法优化', description: '自动生成最优针法路径', icon: '✨' },
-    { title: '格式输出', description: '选择目标刺绣机格式', icon: '💾' }
+    { title: 'Upload Image', description: 'Supports JPG/PNG/SVG formats', icon: '📷' },
+    { title: 'AI Analysis', description: 'Smart pattern and color recognition', icon: '🧠' },
+    { title: 'Stitch Optimization', description: 'Auto-generate optimal stitch paths', icon: '✨' },
+    { title: 'Format Export', description: 'Choose your machine format', icon: '💾' }
   ];
 
   return (
@@ -73,15 +73,15 @@ const ProcessSteps = () => {
           viewport={{ once: true }}
         >
           <div className="relative mb-4">
-            <div className="w-16 h-16 mx-auto bg-gradient-to-br from-purple-600/20 to-pink-600/20 rounded-2xl flex items-center justify-center text-2xl border border-purple-500/20">
+            <div className="w-16 h-16 mx-auto bg-gray-100 dark:bg-gray-800 rounded-2xl flex items-center justify-center text-2xl">
               {step.icon}
             </div>
             {index < steps.length - 1 && (
-              <div className="hidden md:block absolute top-8 left-full w-full h-px bg-gradient-to-r from-purple-300/30 to-transparent -translate-x-8" />
+              <div className="hidden md:block absolute top-8 left-full w-full h-px bg-gray-300 dark:bg-gray-700 -translate-x-8" />
             )}
           </div>
-          <h3 className="text-lg font-semibold text-white mb-2">{step.title}</h3>
-          <p className="text-gray-400 text-sm">{step.description}</p>
+          <h3 className="text-lg font-medium text-gray-900 dark:text-white mb-2">{step.title}</h3>
+          <p className="text-gray-600 dark:text-gray-400 text-sm">{step.description}</p>
         </motion.div>
       ))}
     </div>
@@ -90,10 +90,10 @@ const ProcessSteps = () => {
 
 export default function ProductShowcase() {
   return (
-    <section className="relative py-12 sm:py-16 lg:py-20 bg-gradient-to-b from-slate-900 to-slate-800">
+    <section className="relative py-12 sm:py-16 lg:py-20 bg-gray-50 dark:bg-gray-900">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
-          {/* 处理流程 */}
+          {/* Processing Steps */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -101,16 +101,16 @@ export default function ProductShowcase() {
             viewport={{ once: true }}
             className="text-center mb-20"
           >
-            <h2 className="text-4xl lg:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400 mb-6">
-              四步创造完美刺绣
+            <h2 className="text-4xl lg:text-5xl font-light text-gray-900 dark:text-white mb-6">
+              Perfect Embroidery in Four Simple Steps
             </h2>
-            <p className="text-xl text-gray-300 mb-12 max-w-3xl mx-auto">
-              从图片到刺绣文件，AI 让整个过程变得简单而专业
+            <p className="text-xl text-gray-600 dark:text-gray-300 mb-12 max-w-3xl mx-auto">
+              From image to embroidery file - AI makes the entire process simple and professional
             </p>
             <ProcessSteps />
           </motion.div>
 
-          {/* 核心特性 */}
+          {/* Core Features */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -119,11 +119,11 @@ export default function ProductShowcase() {
             className="mb-20"
           >
             <div className="text-center mb-16">
-              <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
-                为什么选择 StitchFlow
+              <h2 className="text-4xl lg:text-5xl font-light text-gray-900 dark:text-white mb-6">
+                Why Choose StitchFlow
               </h2>
-              <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-                集成最新 AI 技术，提供专业级刺绣设计体验
+              <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+                Integrated with the latest AI technology for professional-grade embroidery design experience
               </p>
             </div>
             
@@ -131,25 +131,25 @@ export default function ProductShowcase() {
               {features.map((feature, index) => (
                 <motion.div
                   key={index}
-                  className="group relative p-8 rounded-3xl bg-gradient-to-br from-slate-800/60 to-slate-900/60 border border-slate-700/50 backdrop-blur-sm hover:border-purple-500/30 transition-all duration-500"
+                  className="group relative p-8 rounded-2xl bg-gray-50 dark:bg-gray-900 border border-gray-200/50 dark:border-gray-800/50 hover:bg-white dark:hover:bg-gray-800 transition-all duration-300"
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: index * 0.1 }}
                   viewport={{ once: true }}
-                  whileHover={{ y: -8, scale: 1.02 }}
+                  whileHover={{ y: -4 }}
                 >
                   <div className="flex items-start gap-6">
-                    <div className={`p-4 rounded-2xl bg-gradient-to-br ${feature.color}/20 border border-purple-500/20 flex-shrink-0`}>
-                      <feature.icon className="w-8 h-8 text-white" />
+                    <div className="p-4 rounded-xl bg-gray-100 dark:bg-gray-800 flex-shrink-0">
+                      <feature.icon className="w-8 h-8 text-gray-700 dark:text-gray-300" />
                     </div>
                     <div className="flex-1">
                       <div className="flex items-center justify-between mb-3">
-                        <h3 className="text-2xl font-semibold text-white">{feature.title}</h3>
-                        <span className="text-sm font-medium text-purple-300 bg-purple-900/30 px-3 py-1 rounded-full">
+                        <h3 className="text-2xl font-medium text-gray-900 dark:text-white">{feature.title}</h3>
+                        <span className="text-sm font-medium text-gray-500 dark:text-gray-400 bg-gray-100 dark:bg-gray-800 px-3 py-1 rounded-full">
                           {feature.stats}
                         </span>
                       </div>
-                      <p className="text-gray-300 leading-relaxed">{feature.description}</p>
+                      <p className="text-gray-600 dark:text-gray-400 leading-relaxed">{feature.description}</p>
                     </div>
                   </div>
                   <div className={`absolute inset-0 rounded-3xl bg-gradient-to-br ${feature.color}/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
@@ -158,7 +158,7 @@ export default function ProductShowcase() {
             </div>
           </motion.div>
 
-          {/* 支持格式 */}
+          {/* Supported Formats */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -167,11 +167,11 @@ export default function ProductShowcase() {
             className="mb-20"
           >
             <div className="text-center mb-12">
-              <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
-                兼容所有主流格式
+              <h2 className="text-4xl lg:text-5xl font-light text-gray-900 dark:text-white mb-6">
+                Compatible with All Major Formats
               </h2>
-              <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-                支持市面上 95% 的刺绣机型，无缝对接您的生产流程
+              <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+                Support for 95% of embroidery machines on the market, seamlessly integrated into your production workflow
               </p>
             </div>
             
@@ -179,26 +179,26 @@ export default function ProductShowcase() {
               {formats.map((format, index) => (
                 <motion.div
                   key={index}
-                  className="group relative p-6 rounded-2xl bg-gradient-to-br from-slate-800/40 to-slate-900/40 border border-slate-700/30 text-center hover:border-purple-500/30 transition-all duration-300"
+                  className="group relative p-6 rounded-xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-center hover:shadow-md transition-all duration-300"
                   initial={{ opacity: 0, scale: 0.8 }}
                   whileInView={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.6, delay: index * 0.1 }}
                   viewport={{ once: true }}
                   whileHover={{ y: -4 }}
                 >
-                  <div className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400 mb-2">
+                  <div className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
                     {format.name}
                   </div>
-                  <div className="text-sm text-gray-400 mb-3">{format.description}</div>
-                  <div className="text-xs text-purple-300 font-medium">
-                    兼容率 {format.usage}
+                  <div className="text-sm text-gray-600 dark:text-gray-400 mb-3">{format.description}</div>
+                  <div className="text-xs text-gray-500 dark:text-gray-400 font-medium">
+                    {format.usage} Compatible
                   </div>
                 </motion.div>
               ))}
             </div>
           </motion.div>
 
-          {/* CTA 区域 */}
+          {/* CTA Section */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -206,35 +206,29 @@ export default function ProductShowcase() {
             viewport={{ once: true }}
             className="text-center"
           >
-            <div className="relative p-12 rounded-3xl bg-gradient-to-br from-purple-900/30 to-pink-900/30 border border-purple-500/20 overflow-hidden">
-              {/* 背景装饰 */}
-              <div className="absolute inset-0 bg-gradient-to-r from-purple-600/10 to-pink-600/10" />
-              <div className="absolute top-0 left-1/4 w-2 h-full bg-gradient-to-b from-purple-400/20 to-transparent" />
-              <div className="absolute top-0 right-1/3 w-1 h-full bg-gradient-to-b from-pink-400/20 to-transparent" />
-              
+            <div className="relative p-12 rounded-2xl bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 overflow-hidden">
               <div className="relative z-10">
-                <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
-                  准备开始创作了吗？
+                <h2 className="text-4xl lg:text-5xl font-light text-gray-900 dark:text-white mb-6">
+                  Ready to Get Started?
                 </h2>
-                <p className="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
-                  上传您的第一张图片，体验 AI 刺绣转换的神奇魅力
+                <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
+                  Upload your first image and experience the magic of AI embroidery conversion
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                   <Link
                     href="/convert"
-                    className="group relative inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-semibold rounded-2xl hover:shadow-2xl hover:shadow-purple-500/25 transform hover:-translate-y-1 transition-all duration-300"
+                    className="group inline-flex items-center gap-3 px-8 py-4 bg-black dark:bg-white text-white dark:text-black font-medium rounded-full hover:opacity-80 transition-all duration-200"
                   >
                     <SparklesIcon className="w-5 h-5" />
-                    <span>立即开始</span>
-                    <div className="absolute inset-0 bg-gradient-to-r from-purple-600 to-pink-600 rounded-2xl blur-xl opacity-30 group-hover:opacity-50 transition-opacity -z-10" />
+                    <span>Start Converting</span>
                   </Link>
                   
                   <Link
                     href="/glossary"
-                    className="inline-flex items-center gap-2 px-8 py-4 border-2 border-gray-600 text-gray-300 font-semibold rounded-2xl hover:border-purple-500 hover:text-purple-300 transition-all duration-300"
+                    className="inline-flex items-center gap-2 px-8 py-4 border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 font-medium rounded-full hover:bg-gray-50 dark:hover:bg-gray-700 transition-all duration-200"
                   >
                     <CogIcon className="w-5 h-5" />
-                    <span>了解更多</span>
+                    <span>Learn More</span>
                   </Link>
                 </div>
               </div>
@@ -243,8 +237,6 @@ export default function ProductShowcase() {
         </div>
       </div>
 
-      {/* 底部渐变 */}
-      <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-slate-800 to-transparent" />
     </section>
   );
 }

@@ -7,6 +7,7 @@ import Feature2 from "@/components/blocks/feature2";
 import Feature3 from "@/components/blocks/feature3";
 import StitchFlowHero from "@/components/hero/StitchFlowHero";
 import ProductShowcase from "@/components/hero/ProductShowcase";
+import EmbroideryShowcase from "@/components/hero/EmbroideryShowcase";
 import Pricing from "@/components/blocks/pricing";
 import Showcase from "@/components/blocks/showcase";
 import Stats from "@/components/blocks/stats";
@@ -44,6 +45,7 @@ export default async function LandingPage({
     <>
       <StitchFlowHero />
       <ProductShowcase />
+      <EmbroideryShowcase />
       {page.branding && <Branding section={page.branding} />}
       {page.introduce && <Feature1 section={page.introduce} />}
       {page.benefit && <Feature2 section={page.benefit} />}

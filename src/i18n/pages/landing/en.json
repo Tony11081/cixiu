@@ -176,8 +176,8 @@
   },
   "usage": {
     "name": "usage",
-    "title": "How to Launch with ShipAny",
-    "description": "Get your AI SaaS startup running in three simple steps:",
+    "title": "How StitchFlow Works",
+    "description": "Transform your images into professional embroidery files in four simple steps:",
     "image": {
       "src": "/imgs/features/1.png"
     },
@@ -185,29 +185,29 @@
     "text_align": "center",
     "items": [
       {
-        "title": "Get ShipAny",
-        "description": "Buy ShipAny with a one-time payment. Check your email for the code and documentation.",
+        "title": "Upload Your Image",
+        "description": "Upload any JPG, PNG, or SVG image. Our AI supports logos, artwork, photos, and hand-drawn designs.",
         "image": {
           "src": "/imgs/features/5.png"
         }
       },
       {
-        "title": "Start Your Project",
-        "description": "Read the documentation and clone the code of ShipAny. Start building your AI SaaS startup.",
+        "title": "AI Analysis & Processing",
+        "description": "Our advanced AI analyzes your image, identifies optimal stitch patterns, and calculates thread paths.",
         "image": {
           "src": "/imgs/features/6.png"
         }
       },
       {
-        "title": "Customize Your Project",
-        "description": "Modify the template with your data and contents. Specific AI functionality needs.",
+        "title": "Choose Your Format",
+        "description": "Select your embroidery machine format (DST, PES, EXP, JEF) and customize density settings.",
         "image": {
           "src": "/imgs/features/7.png"
         }
       },
       {
-        "title": "Deploy to Production",
-        "description": "Deploy your project to production with a few steps and start serving customers immediately.",
+        "title": "Download & Stitch",
+        "description": "Download your professional embroidery file and load it into your machine. Ready to stitch!",
         "image": {
           "src": "/imgs/features/8.png"
         }
@@ -216,116 +216,116 @@
   },
   "feature": {
     "name": "feature",
-    "title": "Key Features of ShipAny",
-    "description": "Everything you need to launch your AI SaaS startup quickly and efficiently.",
+    "title": "Advanced Embroidery Features",
+    "description": "Everything you need for professional embroidery digitizing with cutting-edge AI technology.",
     "items": [
       {
-        "title": "Next.js Boilerplate",
-        "description": "Production-ready Next.js templates with SEO-friendly structure and i18n support.",
-        "icon": "RiNextjsFill"
+        "title": "Smart Stitch Optimization",
+        "description": "AI-powered algorithms optimize stitch density, direction, and pathing for superior quality.",
+        "icon": "RiSparkling2Line"
       },
       {
-        "title": "Authentication & Payments",
-        "description": "Integrated Google OAuth, one-tap login, and Stripe payment processing.",
-        "icon": "RiKey2Fill"
+        "title": "Multi-Format Export",
+        "description": "Export to DST, PES, EXP, JEF, VP3, XXX and other formats for any embroidery machine.",
+        "icon": "RiFileList3Line"
       },
       {
-        "title": "Data Infrastructure",
-        "description": "Built-in Supabase integration for reliable and scalable data storage.",
-        "icon": "RiDatabase2Line"
+        "title": "Thread Color Matching",
+        "description": "Automatic thread color matching with support for major thread brands and custom palettes.",
+        "icon": "RiPaletteLine"
       },
       {
-        "title": "One-Click Deployment",
-        "description": "Seamless deployment to Vercel or Cloudflare with automated setup.",
-        "icon": "RiCloudy2Fill"
+        "title": "Batch Processing",
+        "description": "Process multiple designs simultaneously for efficient production workflows.",
+        "icon": "RiStackLine"
       },
       {
-        "title": "Business Analytics",
-        "description": "Integrated Google Analytics and Search Console for tracking growth.",
-        "icon": "RiBarChart2Line"
+        "title": "Quality Analysis",
+        "description": "Built-in quality checks and stitch count optimization to prevent thread breaks.",
+        "icon": "RiShieldCheckLine"
       },
       {
-        "title": "AI-Ready Infrastructure",
-        "description": "Pre-configured AI integration with built-in credits system and API sales.",
-        "icon": "RiRobot2Line"
+        "title": "Machine Optimization",
+        "description": "Customize output settings for specific embroidery machine brands and models.",
+        "icon": "RiSettings4Line"
       }
     ]
   },
   "stats": {
     "name": "stats",
     "label": "Stats",
-    "title": "People Love ShipAny",
-    "description": "for it's easy to use and fast to ship.",
+    "title": "Trusted by Embroidery Professionals",
+    "description": "Join thousands who trust StitchFlow for their digitizing needs.",
     "icon": "FaRegHeart",
     "items": [
       {
-        "title": "Trusted by",
-        "label": "99+",
-        "description": "Customers"
+        "title": "Conversions Processed",
+        "label": "50K+",
+        "description": "Designs"
       },
       {
-        "title": "Built in",
-        "label": "20+",
-        "description": "Components"
+        "title": "Supported Formats",
+        "label": "12+",
+        "description": "File Types"
       },
       {
-        "title": "Ship Fast in",
-        "label": "5",
-        "description": "Minutes"
+        "title": "Processing Speed",
+        "label": "30",
+        "description": "Seconds"
       }
     ]
   },
   "testimonial": {
     "name": "testimonial",
     "label": "Testimonial",
-    "title": "What Users Say About ShipAny",
-    "description": "Hear from developers and founders who launched their AI startups with ShipAny.",
+    "title": "What Professionals Say About StitchFlow",
+    "description": "Hear from embroidery professionals who trust StitchFlow for their digitizing needs.",
     "icon": "GoThumbsup",
     "items": [
       {
-        "title": "David Chen",
-        "label": "Founder of AIWallpaper.shop",
-        "description": "ShipAny saved us months of development time. We launched our AI wallpaper business in just 2 days and got our first paying customer within a week!",
+        "title": "Sarah Mitchell",
+        "label": "Owner of Custom Threads Embroidery",
+        "description": "StitchFlow revolutionized our workflow. What used to take hours now takes minutes, and the quality matches our professional digitizers. Our productivity increased 300%!",
         "image": {
           "src": "/imgs/users/1.png"
         }
       },
       {
-        "title": "Rachel Kim",
-        "label": "CTO at HeyBeauty.ai",
-        "description": "The pre-built AI infrastructure is a game-changer. We didn't have to worry about architecture - just focused on our AI beauty tech and went live fast.",
+        "title": "Carlos Rodriguez",
+        "label": "Production Manager at StitchCraft Co.",
+        "description": "The AI accuracy is incredible. We process 200+ designs weekly and StitchFlow handles everything from simple logos to complex artwork flawlessly.",
         "image": {
           "src": "/imgs/users/2.png"
         }
       },
       {
-        "title": "Marcus Thompson",
-        "label": "Solo Developer",
-        "description": "As a solo developer, ShipAny gave me everything I needed - auth, payments, AI integration, and beautiful UI. Launched my SaaS in a weekend!",
+        "title": "Emily Watson",
+        "label": "Independent Embroidery Artist",
+        "description": "As a solo artist, StitchFlow gave me enterprise-level capabilities. I can now take on larger orders and compete with big studios. Game-changer!",
         "image": {
           "src": "/imgs/users/3.png"
         }
       },
       {
-        "title": "Sofia Garcia",
-        "label": "CEO of Melodisco",
-        "description": "The templates are production-ready and highly customizable. We built our AI music platform in hours instead of months. Incredible time-to-market!",
+        "title": "Michael Chen",
+        "label": "Technical Director at ThreadMaster",
+        "description": "The format compatibility is outstanding. Works perfectly with our Brother, Janome, and Husqvarna machines. No more conversion headaches!",
         "image": {
           "src": "/imgs/users/4.png"
         }
       },
       {
-        "title": "James Wilson",
-        "label": "Tech Lead at GPTs.works",
-        "description": "ShipAny's infrastructure is rock-solid. We scaled from 0 to 10k users without touching the backend. Best investment for our AI startup.",
+        "title": "Lisa Thompson",
+        "label": "Founder of Artisan Stitches",
+        "description": "StitchFlow's quality is consistent and reliable. We've processed thousands of designs and our customers love the professional results every time.",
         "image": {
           "src": "/imgs/users/5.png"
         }
       },
       {
-        "title": "Anna Zhang",
-        "label": "Startup Founder",
-        "description": "From idea to launch in 3 days! ShipAny's templates and deployment tools made it possible to test our AI business concept incredibly fast.",
+        "title": "David Park",
+        "label": "Embroidery Business Consultant",
+        "description": "I recommend StitchFlow to all my clients. The ROI is immediate - reduced digitizing costs and faster turnaround times. Simply the best solution available.",
         "image": {
           "src": "/imgs/users/6.png"
         }
@@ -335,50 +335,50 @@
   "faq": {
     "name": "faq",
     "label": "FAQ",
-    "title": "Frequently Asked Questions About ShipAny",
-    "description": "Have another question? Contact us on Discord or by email.",
+    "title": "Frequently Asked Questions About StitchFlow",
+    "description": "Have another question? Contact us by email or through our support system.",
     "items": [
       {
-        "title": "What exactly is ShipAny and how does it work?",
-        "description": "ShipAny is a comprehensive NextJS boilerplate designed specifically for building AI SaaS startups. It provides ready-to-use templates, infrastructure setup, and deployment tools that help you launch your AI business in hours instead of days."
+        "title": "What exactly is StitchFlow and how does it work?",
+        "description": "StitchFlow is an AI-powered embroidery digitizing platform that converts images into professional embroidery files. Simply upload your image, and our advanced AI analyzes it to create optimized stitch patterns compatible with all major embroidery machines."
       },
       {
-        "title": "Do I need advanced technical skills to use ShipAny?",
-        "description": "While basic programming knowledge is helpful, ShipAny is designed to be developer-friendly. Our templates and documentation make it easy to get started, even if you're not an expert in AI or cloud infrastructure."
+        "title": "Do I need embroidery experience to use StitchFlow?",
+        "description": "Not at all! StitchFlow is designed for everyone, from beginners to professionals. Our AI handles all the complex digitizing work automatically. Just upload your image and download the professional embroidery file."
       },
       {
-        "title": "What types of AI SaaS can I build with ShipAny?",
-        "description": "ShipAny supports a wide range of AI applications, from content generation to data analysis tools. Our templates cover popular use cases like AI chatbots, content generators, image processing apps, and more."
+        "title": "What image formats can I upload?",
+        "description": "StitchFlow accepts JPG, PNG, SVG, and other common image formats. For best results, use high-resolution images with clear contrast. Our AI works with photos, logos, artwork, and hand-drawn designs."
       },
       {
-        "title": "How long does it typically take to launch with ShipAny?",
-        "description": "With ShipAny, you can have a working prototype in hours and a production-ready application in hours. Our one-click deployment and pre-configured infrastructure significantly reduce the traditional months-long development cycle."
+        "title": "How long does it take to convert an image?",
+        "description": "Most conversions complete in under 30 seconds. Complex designs with many colors may take up to 2 minutes. Our AI processes your image in the cloud for consistent, fast results."
       },
       {
-        "title": "What's included in the ShipAny infrastructure?",
-        "description": "ShipAny provides a complete infrastructure stack including authentication, database setup, API integration, payment processing, and scalable cloud deployment. Everything is pre-configured following industry best practices."
+        "title": "Which embroidery machines are supported?",
+        "description": "StitchFlow exports to all major formats including DST, PES, EXP, JEF, VP3, and XXX. These work with Brother, Janome, Husqvarna, Singer, Pfaff, and virtually all commercial and home embroidery machines."
       },
       {
-        "title": "Can I customize the templates to match my brand?",
-        "description": "Absolutely! All ShipAny templates are fully customizable. You can modify the design, features, and functionality to match your brand identity and specific business requirements while maintaining the robust underlying infrastructure."
+        "title": "Can I adjust the design after AI processing?",
+        "description": "Yes! StitchFlow provides options to adjust stitch density, resize designs, and modify thread colors before downloading. For advanced edits, you can import our files into your favorite embroidery software."
       }
     ]
   },
   "cta": {
     "name": "cta",
-    "title": "Ship your first AI SaaS Startup",
-    "description": "Start from here, ship with ShipAny.",
+    "title": "Ready to Transform Your Designs?",
+    "description": "Start converting images to professional embroidery files today.",
     "buttons": [
       {
-        "title": "Get ShipAny",
-        "url": "https://sewgen.com",
-        "target": "_blank",
-        "icon": "GoArrowUpRight"
+        "title": "Start Converting",
+        "url": "/convert",
+        "target": "_self",
+        "icon": "RiFlashlightFill"
       },
       {
-        "title": "Read Document",
-        "url": "https://docs.sewgen.com",
-        "target": "_blank",
+        "title": "View Examples",
+        "url": "/showcase",
+        "target": "_self",
         "variant": "outline"
       }
     ]
@@ -386,19 +386,19 @@
   "footer": {
     "name": "footer",
     "brand": {
-      "title": "ShipAny",
-      "description": "ShipAny is a NextJS boilerplate for building AI SaaS startups. Ship Fast with a variety of templates and components.",
+      "title": "StitchFlow",
+      "description": "StitchFlow is an AI-powered embroidery digitizing platform. Transform any image into professional embroidery files in seconds.",
       "logo": {
         "src": "/logo.png",
-        "alt": "ShipAny"
+        "alt": "StitchFlow"
       },
       "url": "/"
     },
-    "copyright": "© 2025 • ShipAny All rights reserved.",
+    "copyright": "© 2025 • StitchFlow All rights reserved.",
     "nav": {
       "items": [
         {
-          "title": "About",
+          "title": "Product",
           "children": [
             {
               "title": "Features",
@@ -406,13 +406,13 @@
               "target": "_self"
             },
             {
-              "title": "Showcases",
-              "url": "/#showcase",
+              "title": "Examples",
+              "url": "/showcase",
               "target": "_self"
             },
             {
               "title": "Pricing",
-              "url": "/#pricing",
+              "url": "/pricing",
               "target": "_self"
             }
           ]
@@ -421,39 +421,39 @@
           "title": "Resources",
           "children": [
             {
-              "title": "Documents",
-              "url": "https://docs.sewgen.com",
-              "target": "_blank"
+              "title": "Help Center",
+              "url": "/docs",
+              "target": "_self"
             },
             {
-              "title": "Components",
-              "url": "https://sewgen.com/components",
-              "target": "_blank"
+              "title": "Format Guide",
+              "url": "/docs/formats",
+              "target": "_self"
             },
             {
-              "title": "Templates",
-              "url": "https://sewgen.com/templates",
-              "target": "_blank"
+              "title": "API Docs",
+              "url": "/docs/api",
+              "target": "_self"
             }
           ]
         },
         {
-          "title": "Friends",
+          "title": "Company",
           "children": [
             {
-              "title": "ThinkAny",
-              "url": "https://thinkany.ai",
-              "target": "_blank"
+              "title": "About Us",
+              "url": "/about",
+              "target": "_self"
             },
             {
-              "title": "HeyBeauty",
-              "url": "https://heybeauty.ai",
-              "target": "_blank"
+              "title": "Contact",
+              "url": "/contact",
+              "target": "_self"
             },
             {
-              "title": "Pagen",
-              "url": "https://pagen.so",
-              "target": "_blank"
+              "title": "Blog",
+              "url": "/blog",
+              "target": "_self"
             }
           ]
         }
@@ -464,25 +464,19 @@
         {
           "title": "X",
           "icon": "RiTwitterXFill",
-          "url": "https://x.com/sewgen_ai",
+          "url": "https://x.com/stitchflow_ai",
           "target": "_blank"
         },
         {
           "title": "Github",
           "icon": "RiGithubFill",
-          "url": "https://github.com/sewgen",
-          "target": "_blank"
-        },
-        {
-          "title": "Discord",
-          "icon": "RiDiscordFill",
-          "url": "https://discord.gg/HQNnrzjZQS",
+          "url": "https://github.com/stitchflow",
           "target": "_blank"
         },
         {
           "title": "Email",
           "icon": "RiMailLine",
-          "url": "mailto:support@sewgen.com",
+          "url": "mailto:support@stitchflow.ai",
           "target": "_self"
         }
       ]

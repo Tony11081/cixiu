@@ -20,7 +20,10 @@
       "Bash(grep:*)",
       "Bash(npm run lint)",
       "WebFetch(domain:docs.orama.com)",
-      "WebFetch(domain:fumadocs.dev)"
+      "WebFetch(domain:fumadocs.dev)",
+      "Bash(npm run typecheck:*)",
+      "Bash(npm run:*)",
+      "Bash(timeout 30 npm run dev:*)"
     ],
     "deny": []
   }
