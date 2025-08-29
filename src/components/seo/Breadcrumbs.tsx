@@ -88,7 +88,7 @@ export const createFormatBreadcrumbs = (format: string): BreadcrumbItem[] => [
 ];
 
 export const createMachineBreadcrumbs = (brand: string, model?: string): BreadcrumbItem[] => {
-  const breadcrumbs = [
+  const breadcrumbs: BreadcrumbItem[] = [
     { name: '机型支持', href: '/machines' },
     { name: brand, href: `/machines/${brand.toLowerCase()}` }
   ];

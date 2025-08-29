@@ -5,7 +5,7 @@ import { EmbroideryService } from "@/services/embroidery";
 
 export async function GET(
   request: NextRequest,
-  { params }: { params: { uuid: string } }
+  { params }: { params: Promise<{ uuid: string }> }
 ) {
   try {
     const userUuid = await getUserUuid();
@@ -13,7 +13,7 @@ export async function GET(
       return respErr("Authentication required");
     }
 
-    const projectUuid = params.uuid;
+    const { uuid: projectUuid } = await params;
     if (!projectUuid) {
       return respErr("Project UUID is required");
     }
@@ -29,10 +29,10 @@ export async function GET(
     console.error("Error getting project details:", error);
     if (error instanceof Error) {
       if (error.message === "Project not found") {
-        return respErr("Project not found", 404);
+        return new Response(JSON.stringify({ code: -1, message: "Project not found" }), { status: 404 });
       }
       if (error.message === "Access denied") {
-        return respErr("Access denied", 403);
+        return new Response(JSON.stringify({ code: -1, message: "Access denied" }), { status: 403 });
       }
     }
     return respErr("Failed to get project details");
@@ -41,7 +41,7 @@ export async function GET(
 
 export async function DELETE(
   request: NextRequest,
-  { params }: { params: { uuid: string } }
+  { params }: { params: Promise<{ uuid: string }> }
 ) {
   try {
     const userUuid = await getUserUuid();
@@ -49,7 +49,7 @@ export async function DELETE(
       return respErr("Authentication required");
     }
 
-    const projectUuid = params.uuid;
+    const { uuid: projectUuid } = await params;
     if (!projectUuid) {
       return respErr("Project UUID is required");
     }
@@ -62,10 +62,10 @@ export async function DELETE(
     console.error("Error deleting project:", error);
     if (error instanceof Error) {
       if (error.message === "Project not found") {
-        return respErr("Project not found", 404);
+        return new Response(JSON.stringify({ code: -1, message: "Project not found" }), { status: 404 });
       }
       if (error.message === "Access denied") {
-        return respErr("Access denied", 403);
+        return new Response(JSON.stringify({ code: -1, message: "Access denied" }), { status: 403 });
       }
     }
     return respErr("Failed to delete project");

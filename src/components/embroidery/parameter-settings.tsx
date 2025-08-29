@@ -419,7 +419,7 @@ export default function ParameterSettings({
                               <div className="flex items-center justify-between mb-1">
                                 <span className="font-medium text-sm">{format}</span>
                                 {targetFormat === format && (
-                                  <Badge variant="default" size="sm">Selected</Badge>
+                                  <Badge variant="default">Selected</Badge>
                                 )}
                               </div>
                               <p className="text-xs text-gray-600 mb-1">{info.desc}</p>

@@ -116,7 +116,7 @@ const nextConfig = {
       },
       // Format variations redirects
       {
-        source: '/convert/:source_:target',
+        source: '/convert/:source\\_:target',
         destination: '/convert/:source-to-:target',
         permanent: true,
       },

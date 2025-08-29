@@ -103,9 +103,10 @@ export async function deleteEmbroideryProject(
         eq(embroideryProjects.uuid, uuid),
         eq(embroideryProjects.user_uuid, userUuid)
       )
-    );
+    )
+    .returning({ id: embroideryProjects.id });
 
-  return result.rowCount > 0;
+  return result.length > 0;
 }
 
 // Fabric preset operations
@@ -188,13 +189,10 @@ export async function updateProcessingLog(
 
 // Statistics and analytics
 export async function getProjectStatistics(userUuid?: string) {
-  let query = db().select().from(embroideryProjects);
-  
-  if (userUuid) {
-    query = query.where(eq(embroideryProjects.user_uuid, userUuid));
-  }
-
-  const projects = await query;
+  const projects = await db()
+    .select()
+    .from(embroideryProjects)
+    .where(userUuid ? eq(embroideryProjects.user_uuid, userUuid) : undefined);
 
   const total = projects.length;
   const completed = projects.filter(p => p.processing_status === "completed").length;

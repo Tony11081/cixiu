@@ -73,7 +73,7 @@ export async function POST(request: NextRequest) {
       project.original_image_url,
       parameters,
       targetFormat || "DST",
-      fabricPreset
+      fabricPreset as any
     ).catch(error => {
       console.error("Background processing failed:", error);
     });

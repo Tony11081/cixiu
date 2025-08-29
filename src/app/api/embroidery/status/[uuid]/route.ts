@@ -11,14 +11,14 @@ const redis = new Redis({
 
 export async function GET(
   request: NextRequest,
-  { params }: { params: { uuid: string } }
+  { params }: { params: Promise<{ uuid: string }> }
 ) {
   const userUuid = await getUserUuid();
   if (!userUuid) {
     return respErr("Authentication required");
   }
 
-  const projectUuid = params.uuid;
+  const { uuid: projectUuid } = await params;
   if (!projectUuid) {
     return respErr("Project UUID is required");
   }
@@ -33,11 +33,11 @@ export async function GET(
   try {
     const project = await findEmbroideryProjectByUuid(projectUuid);
     if (!project) {
-      return respErr("Project not found", 404);
+      return new Response(JSON.stringify({ code: -1, message: "Project not found" }), { status: 404 });
     }
 
     if (project.user_uuid !== userUuid) {
-      return respErr("Access denied", 403);
+      return new Response(JSON.stringify({ code: -1, message: "Access denied" }), { status: 403 });
     }
 
     const logs = await getProjectProcessingLogs(projectUuid);
@@ -64,7 +64,7 @@ async function handleSSE(request: NextRequest, projectUuid: string, userUuid: st
   // Verify project ownership first
   const project = await findEmbroideryProjectByUuid(projectUuid);
   if (!project || project.user_uuid !== userUuid) {
-    return respErr("Access denied", 403);
+    return new Response(JSON.stringify({ code: -1, message: "Access denied" }), { status: 403 });
   }
 
   const encoder = new TextEncoder();

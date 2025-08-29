@@ -13,13 +13,13 @@ import { localeNames } from "@/i18n/locale";
 
 export default function ({ isIcon = false }: { isIcon?: boolean }) {
   const params = useParams();
-  const locale = params.locale as string;
+  const locale = params?.locale as string;
   const router = useRouter();
   const pathname = usePathname();
 
   const handleSwitchLanguage = (value: string) => {
     if (value !== locale) {
-      let newPathName = pathname.replace(`/${locale}`, `/${value}`);
+      let newPathName = pathname?.replace(`/${locale}`, `/${value}`) || `/${value}`;
       if (!newPathName.startsWith(`/${value}`)) {
         newPathName = `/${value}${newPathName}`;
       }

@@ -1,5 +1,6 @@
 import { NextRequest } from "next/server";
 import { db } from "@/db";
+import { users } from "@/db/schema";
 import Redis from "ioredis";
 
 const redis = new Redis({
@@ -14,7 +15,7 @@ export async function GET(request: NextRequest) {
 
   // Database check
   try {
-    await db().select().from('users').limit(1);
+    await db().select().from(users).limit(1);
     checks.database = { status: 'healthy', responseTime: Date.now() - startTime };
   } catch (error) {
     checks.database = { 
@@ -52,9 +53,12 @@ export async function GET(request: NextRequest) {
   // Python processor check
   try {
     const pyStart = Date.now();
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 5000);
     const response = await fetch(`${process.env.PY_PROCESSOR_URL || 'http://localhost:8001'}/health`, {
-      timeout: 5000,
+      signal: controller.signal,
     });
+    clearTimeout(timeoutId);
     
     if (response.ok) {
       checks.python_processor = { status: 'healthy', responseTime: Date.now() - pyStart };

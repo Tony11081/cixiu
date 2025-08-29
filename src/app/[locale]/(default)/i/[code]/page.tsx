@@ -8,7 +8,7 @@ import { useParams } from "next/navigation";
 
 export default function () {
   const params = useParams();
-  const code = params.code as string;
+  const code = params?.code as string;
 
   useEffect(() => {
     // expires 30 days

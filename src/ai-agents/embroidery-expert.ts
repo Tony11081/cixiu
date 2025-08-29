@@ -214,7 +214,7 @@ Focus on practical, production-tested optimizations that will improve the final 
       stitchDensity: Math.max(0.3, Math.min(2.0, optimized.stitchDensity || original.stitchDensity)),
       removeBackground: typeof optimized.removeBackground === 'boolean' ? optimized.removeBackground : original.removeBackground,
       qualityMode: ['high', 'standard', 'fast'].includes(optimized.qualityMode) ? optimized.qualityMode : original.qualityMode,
-      stitchTypes: Array.isArray(optimized.stitchTypes) ? optimized.stitchTypes.filter(type => ['run', 'satin', 'fill'].includes(type)) : original.stitchTypes,
+      stitchTypes: Array.isArray(optimized.stitchTypes) ? optimized.stitchTypes.filter((type: string) => ['run', 'satin', 'fill'].includes(type)) : original.stitchTypes,
       pullCompensation: Math.max(-10, Math.min(10, optimized.pullCompensation || original.pullCompensation)),
       underlayEnabled: typeof optimized.underlayEnabled === 'boolean' ? optimized.underlayEnabled : original.underlayEnabled,
       underlayType: ['edge-run', 'zigzag', 'none'].includes(optimized.underlayType) ? optimized.underlayType : original.underlayType,

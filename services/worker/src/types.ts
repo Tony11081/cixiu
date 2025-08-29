@@ -25,6 +25,15 @@ export interface StageResult {
   metadata?: Record<string, any>;
 }
 
+export interface ProcessingResult {
+  success: boolean;
+  data?: StitchIR;
+  error?: string;
+  stage: ProcessingStage;
+  processingTime: number;
+  metadata?: Record<string, any>;
+}
+
 export interface ProjectEvent {
   type: 'StageStarted' | 'StageCompleted' | 'StageFailed' | 'Progress' | 'RetryScheduled';
   projectUuid: string;

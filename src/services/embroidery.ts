@@ -391,4 +391,44 @@ export class EmbroideryService {
       throw error;
     }
   }
+
+  /**
+   * Update embroidery project with final results
+   */
+  static async updateEmbroideryProjectResults(
+    projectUuid: string,
+    results: {
+      embroidery_file_url: string;
+      stitch_count: number;
+      thread_colors: number;
+      design_width_mm?: number;
+      design_height_mm?: number;
+      quality_score?: number;
+      processing_time?: number;
+    }
+  ) {
+    try {
+      return await updateEmbroideryProjectResults(projectUuid, results);
+    } catch (error) {
+      console.error("Error updating project results:", error);
+      throw error;
+    }
+  }
+
+  /**
+   * Update embroidery project status
+   */
+  static async updateEmbroideryProjectStatus(
+    projectUuid: string,
+    status: ProcessingStatus,
+    stage: ProcessingStage,
+    progress: number
+  ) {
+    try {
+      return await updateEmbroideryProjectStatus(projectUuid, status, stage, progress);
+    } catch (error) {
+      console.error("Error updating project status:", error);
+      throw error;
+    }
+  }
 }

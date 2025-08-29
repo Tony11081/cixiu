@@ -32,7 +32,7 @@ export default function ({
           href={item.url as any}
           className={cn(
             buttonVariants({ variant: "ghost" }),
-            item.is_active || pathname.includes(item.url as any)
+            item.is_active || pathname?.includes(item.url as any)
               ? "bg-muted/50 text-primary hover:bg-muted hover:text-primary"
               : "hover:bg-transparent hover:underline",
             "justify-start"

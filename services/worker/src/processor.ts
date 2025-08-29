@@ -15,7 +15,7 @@ export class JobProcessor {
 
   constructor() {
     this.queueManager = new QueueManager();
-    this.stateMachine = new StateMachine();
+    this.stateMachine = new StateMachine(this.queueManager);
     this.redis = new Redis({
       host: process.env.REDIS_HOST || 'localhost',
       port: parseInt(process.env.REDIS_PORT || '6379'),

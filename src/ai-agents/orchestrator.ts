@@ -10,7 +10,8 @@ import {
   AIAnalysisResult, 
   GeneratedDesign,
   EmbroideryFileFormat,
-  FabricPreset 
+  FabricPreset,
+  ProcessingStage as ProcessingStageType
 } from "@/types/embroidery";
 
 export interface ProcessingStage {
@@ -354,7 +355,7 @@ export class ProcessingOrchestrator {
 
     // Update project with final results
     await EmbroideryService.updateEmbroideryProjectResults(context.projectUuid, {
-      embroidery_file_url: design.fileUrl,
+      embroidery_file_url: (design as any).fileUrl,
       stitch_count: design.statistics.totalStitches,
       thread_colors: design.colorMapping.length,
       design_width_mm: design.bounds.width,
@@ -418,7 +419,7 @@ export class ProcessingOrchestrator {
     await EmbroideryService.updateEmbroideryProjectStatus(
       context.projectUuid,
       progress === 100 ? "completed" : "processing",
-      stageMap[currentStage] || "processing",
+      (stageMap[currentStage] || "init") as ProcessingStageType,
       progress
     );
   }

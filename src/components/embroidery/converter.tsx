@@ -317,16 +317,25 @@ export default function EmbroideryConverter() {
 
         {state.currentStep === "processing" && state.projectUuid && (
           <ProcessingStatus
-            projectUuid={state.projectUuid}
             progress={state.processingProgress}
-            stage={state.processingStage}
+            status={state.processingProgress === 100 ? "completed" : "processing"}
+            message={state.processingStage}
           />
         )}
 
         {state.currentStep === "results" && state.results && (
           <ResultsViewer
             results={state.results}
-            onStartNew={resetConverter}
+            onDownload={(result) => {
+              // Handle download logic
+              window.open(result.downloadUrl, '_blank');
+            }}
+            onPreview={(result) => {
+              // Handle preview logic
+              if (result.previewUrl) {
+                window.open(result.previewUrl, '_blank');
+              }
+            }}
           />
         )}
       </div>

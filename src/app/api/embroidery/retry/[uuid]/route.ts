@@ -5,7 +5,7 @@ import { EmbroideryService } from "@/services/embroidery";
 
 export async function POST(
   request: NextRequest,
-  { params }: { params: { uuid: string } }
+  { params }: { params: Promise<{ uuid: string }> }
 ) {
   try {
     const userUuid = await getUserUuid();
@@ -13,7 +13,7 @@ export async function POST(
       return respErr("Authentication required");
     }
 
-    const projectUuid = params.uuid;
+    const { uuid: projectUuid } = await params;
     if (!projectUuid) {
       return respErr("Project UUID is required");
     }
@@ -31,13 +31,13 @@ export async function POST(
     console.error("Error retrying project processing:", error);
     if (error instanceof Error) {
       if (error.message === "Project not found") {
-        return respErr("Project not found", 404);
+        return new Response(JSON.stringify({ code: -1, message: "Project not found" }), { status: 404 });
       }
       if (error.message === "Access denied") {
-        return respErr("Access denied", 403);
+        return new Response(JSON.stringify({ code: -1, message: "Access denied" }), { status: 403 });
       }
       if (error.message === "Project is not in failed state") {
-        return respErr("Project is not in failed state", 400);
+        return new Response(JSON.stringify({ code: -1, message: "Project is not in failed state" }), { status: 400 });
       }
     }
     return respErr("Failed to retry processing");
