@@ -1,0 +1,32 @@
+{
+  "name": "stitchflow-worker",
+  "version": "1.0.0",
+  "description": "StitchFlow Worker Service for queue processing",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "watch": "tsc --watch"
+  },
+  "dependencies": {
+    "ioredis": "^5.3.2",
+    "bull": "^4.12.2",
+    "axios": "^1.6.8",
+    "drizzle-orm": "^0.29.4",
+    "postgres": "^3.4.3",
+    "dotenv": "^16.4.5",
+    "pino": "^8.19.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@types/uuid": "^9.0.8",
+    "tsx": "^4.7.1",
+    "typescript": "^5.4.3",
+    "ts-node": "^10.9.2"
+  },
+  "keywords": ["embroidery", "worker", "queue", "processing"],
+  "author": "StitchFlow Team",
+  "license": "MIT"
+}

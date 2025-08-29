@@ -1,0 +1,301 @@
+{
+  "presets": [
+    {
+      "preset_name": "Cotton Standard",
+      "fabric_type": "cotton",
+      "needle_type": "Universal 75/11",
+      "thread_weight": "40wt Rayon",
+      "hoop_pressure": "Medium",
+      "stabilizer_type": "Tear-away Medium",
+      "max_width_mm": 200,
+      "max_height_mm": 120,
+      "stitch_density": "0.6mm",
+      "pull_compensation": "2%",
+      "underlay_settings": {
+        "enabled": true,
+        "type": "edge-run",
+        "density": 0.8,
+        "angle": 45
+      },
+      "parameters": {
+        "needleSize": "75/11",
+        "threadWeight": 40,
+        "hoopPressure": "medium",
+        "stabilizer": "tear-away-medium",
+        "stitchDensity": 0.6,
+        "pullCompensationX": 1.02,
+        "pullCompensationY": 1.01,
+        "underlayDensity": 0.8,
+        "maxSpeed": 800,
+        "trimSettings": {
+          "autoTrim": true,
+          "jumpStitchLength": 12
+        }
+      }
+    },
+    {
+      "preset_name": "Cotton Premium",
+      "fabric_type": "cotton",
+      "needle_type": "Universal 80/12",
+      "thread_weight": "40wt Polyester",
+      "hoop_pressure": "Medium-High",
+      "stabilizer_type": "Cut-away Light",
+      "max_width_mm": 250,
+      "max_height_mm": 150,
+      "stitch_density": "0.5mm",
+      "pull_compensation": "1.5%",
+      "underlay_settings": {
+        "enabled": true,
+        "type": "zigzag",
+        "density": 0.7,
+        "angle": 30
+      },
+      "parameters": {
+        "needleSize": "80/12",
+        "threadWeight": 40,
+        "hoopPressure": "medium-high",
+        "stabilizer": "cut-away-light",
+        "stitchDensity": 0.5,
+        "pullCompensationX": 1.015,
+        "pullCompensationY": 1.01,
+        "underlayDensity": 0.7,
+        "maxSpeed": 900,
+        "trimSettings": {
+          "autoTrim": true,
+          "jumpStitchLength": 15
+        }
+      }
+    },
+    {
+      "preset_name": "Jersey Knit",
+      "fabric_type": "knit",
+      "needle_type": "Ballpoint 75/11",
+      "thread_weight": "40wt Polyester",
+      "hoop_pressure": "Light",
+      "stabilizer_type": "Cut-away Medium",
+      "max_width_mm": 150,
+      "max_height_mm": 100,
+      "stitch_density": "0.8mm",
+      "pull_compensation": "4%",
+      "underlay_settings": {
+        "enabled": true,
+        "type": "edge-run",
+        "density": 0.6,
+        "angle": 0
+      },
+      "parameters": {
+        "needleSize": "75/11",
+        "threadWeight": 40,
+        "hoopPressure": "light",
+        "stabilizer": "cut-away-medium",
+        "stitchDensity": 0.8,
+        "pullCompensationX": 1.04,
+        "pullCompensationY": 1.02,
+        "underlayDensity": 0.6,
+        "maxSpeed": 600,
+        "trimSettings": {
+          "autoTrim": true,
+          "jumpStitchLength": 10
+        }
+      }
+    },
+    {
+      "preset_name": "Hoodie Fleece",
+      "fabric_type": "hoodie",
+      "needle_type": "Ballpoint 90/14",
+      "thread_weight": "40wt Polyester",
+      "hoop_pressure": "Light-Medium",
+      "stabilizer_type": "Cut-away Heavy",
+      "max_width_mm": 180,
+      "max_height_mm": 120,
+      "stitch_density": "0.7mm",
+      "pull_compensation": "3%",
+      "underlay_settings": {
+        "enabled": true,
+        "type": "zigzag",
+        "density": 0.9,
+        "angle": 45
+      },
+      "parameters": {
+        "needleSize": "90/14",
+        "threadWeight": 40,
+        "hoopPressure": "light-medium",
+        "stabilizer": "cut-away-heavy",
+        "stitchDensity": 0.7,
+        "pullCompensationX": 1.03,
+        "pullCompensationY": 1.015,
+        "underlayDensity": 0.9,
+        "maxSpeed": 650,
+        "trimSettings": {
+          "autoTrim": true,
+          "jumpStitchLength": 8
+        }
+      }
+    },
+    {
+      "preset_name": "Canvas Duck",
+      "fabric_type": "canvas",
+      "needle_type": "Heavy Duty 100/16",
+      "thread_weight": "30wt Polyester",
+      "hoop_pressure": "High",
+      "stabilizer_type": "Tear-away Heavy",
+      "max_width_mm": 300,
+      "max_height_mm": 180,
+      "stitch_density": "0.4mm",
+      "pull_compensation": "1%",
+      "underlay_settings": {
+        "enabled": false,
+        "type": "none",
+        "density": 0,
+        "angle": 0
+      },
+      "parameters": {
+        "needleSize": "100/16",
+        "threadWeight": 30,
+        "hoopPressure": "high",
+        "stabilizer": "tear-away-heavy",
+        "stitchDensity": 0.4,
+        "pullCompensationX": 1.01,
+        "pullCompensationY": 1.005,
+        "underlayDensity": 0,
+        "maxSpeed": 500,
+        "trimSettings": {
+          "autoTrim": true,
+          "jumpStitchLength": 20
+        }
+      }
+    },
+    {
+      "preset_name": "Terry Towel",
+      "fabric_type": "terry",
+      "needle_type": "Universal 90/14",
+      "thread_weight": "40wt Polyester",
+      "hoop_pressure": "Medium",
+      "stabilizer_type": "Water Soluble",
+      "max_width_mm": 120,
+      "max_height_mm": 80,
+      "stitch_density": "0.9mm",
+      "pull_compensation": "5%",
+      "underlay_settings": {
+        "enabled": true,
+        "type": "zigzag",
+        "density": 1.2,
+        "angle": 90
+      },
+      "parameters": {
+        "needleSize": "90/14",
+        "threadWeight": 40,
+        "hoopPressure": "medium",
+        "stabilizer": "water-soluble",
+        "stitchDensity": 0.9,
+        "pullCompensationX": 1.05,
+        "pullCompensationY": 1.025,
+        "underlayDensity": 1.2,
+        "maxSpeed": 400,
+        "trimSettings": {
+          "autoTrim": false,
+          "jumpStitchLength": 6
+        }
+      }
+    },
+    {
+      "preset_name": "Synthetic Leather",
+      "fabric_type": "leather",
+      "needle_type": "Leather 90/14",
+      "thread_weight": "30wt Polyester",
+      "hoop_pressure": "Medium-High",
+      "stabilizer_type": "Tear-away Light",
+      "max_width_mm": 200,
+      "max_height_mm": 120,
+      "stitch_density": "0.5mm",
+      "pull_compensation": "0%",
+      "underlay_settings": {
+        "enabled": false,
+        "type": "none",
+        "density": 0,
+        "angle": 0
+      },
+      "parameters": {
+        "needleSize": "90/14",
+        "threadWeight": 30,
+        "hoopPressure": "medium-high",
+        "stabilizer": "tear-away-light",
+        "stitchDensity": 0.5,
+        "pullCompensationX": 1.0,
+        "pullCompensationY": 1.0,
+        "underlayDensity": 0,
+        "maxSpeed": 600,
+        "trimSettings": {
+          "autoTrim": true,
+          "jumpStitchLength": 15
+        }
+      }
+    },
+    {
+      "preset_name": "Denim Heavy",
+      "fabric_type": "denim",
+      "needle_type": "Heavy Duty 110/18",
+      "thread_weight": "30wt Polyester",
+      "hoop_pressure": "High",
+      "stabilizer_type": "Cut-away Medium",
+      "max_width_mm": 250,
+      "max_height_mm": 150,
+      "stitch_density": "0.4mm",
+      "pull_compensation": "1%",
+      "underlay_settings": {
+        "enabled": true,
+        "type": "edge-run",
+        "density": 0.5,
+        "angle": 0
+      },
+      "parameters": {
+        "needleSize": "110/18",
+        "threadWeight": 30,
+        "hoopPressure": "high",
+        "stabilizer": "cut-away-medium",
+        "stitchDensity": 0.4,
+        "pullCompensationX": 1.01,
+        "pullCompensationY": 1.005,
+        "underlayDensity": 0.5,
+        "maxSpeed": 450,
+        "trimSettings": {
+          "autoTrim": true,
+          "jumpStitchLength": 18
+        }
+      }
+    },
+    {
+      "preset_name": "Silk Delicate",
+      "fabric_type": "silk",
+      "needle_type": "Sharp 65/9",
+      "thread_weight": "50wt Silk",
+      "hoop_pressure": "Very Light",
+      "stabilizer_type": "Water Soluble Film",
+      "max_width_mm": 100,
+      "max_height_mm": 60,
+      "stitch_density": "0.3mm",
+      "pull_compensation": "1%",
+      "underlay_settings": {
+        "enabled": true,
+        "type": "edge-run",
+        "density": 0.4,
+        "angle": 15
+      },
+      "parameters": {
+        "needleSize": "65/9",
+        "threadWeight": 50,
+        "hoopPressure": "very-light",
+        "stabilizer": "water-soluble-film",
+        "stitchDensity": 0.3,
+        "pullCompensationX": 1.01,
+        "pullCompensationY": 1.005,
+        "underlayDensity": 0.4,
+        "maxSpeed": 300,
+        "trimSettings": {
+          "autoTrim": true,
+          "jumpStitchLength": 8
+        }
+      }
+    }
+  ]
+}

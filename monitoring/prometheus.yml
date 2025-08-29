@@ -1,0 +1,43 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+rule_files:
+  - "alert_rules.yml"
+
+alerting:
+  alertmanagers:
+    - static_configs:
+        - targets: []
+
+scrape_configs:
+  # Web API metrics
+  - job_name: 'stitchflow-web-api'
+    static_configs:
+      - targets: ['web-api:3000']
+    metrics_path: '/api/embroidery/metrics'
+    params:
+      format: ['prometheus']
+    scrape_interval: 30s
+
+  # Python processor metrics  
+  - job_name: 'stitchflow-py-processor'
+    static_configs:
+      - targets: ['py-processor:8000']
+    metrics_path: '/metrics'
+    scrape_interval: 30s
+
+  # Redis metrics
+  - job_name: 'redis'
+    static_configs:
+      - targets: ['redis:6379']
+
+  # PostgreSQL metrics
+  - job_name: 'postgres'
+    static_configs:
+      - targets: ['postgres:5432']
+
+  # System metrics
+  - job_name: 'node-exporter'
+    static_configs:
+      - targets: ['node-exporter:9100']
