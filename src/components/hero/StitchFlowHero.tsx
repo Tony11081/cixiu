@@ -106,7 +106,7 @@ export default function StitchFlowHero() {
   ];
 
   return (
-    <div className="relative min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 overflow-hidden">
+    <div className="relative min-h-screen bg-white dark:bg-gray-950 overflow-hidden">
       {/* 动态背景网格 */}
       <div 
         className="absolute inset-0 opacity-20"
@@ -133,18 +133,18 @@ export default function StitchFlowHero() {
           {/* 主标题区域 */}
           <div className="text-center mb-16">
             <AnimatedText delay={0.2}>
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-purple-900/50 to-pink-900/50 border border-purple-500/20 mb-8">
-                <SparklesIcon className="w-4 h-4 text-purple-300" />
-                <span className="text-sm font-medium text-purple-100">AI 驱动的专业刺绣平台</span>
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gray-100 dark:bg-gray-900 border border-gray-200 dark:border-gray-800 mb-8">
+                <SparklesIcon className="w-4 h-4 text-gray-600 dark:text-gray-400" />
+                <span className="text-sm font-medium text-gray-600 dark:text-gray-300">AI 驱动的专业刺绣平台</span>
               </div>
             </AnimatedText>
 
             <AnimatedText delay={0.4}>
-              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 sm:mb-8">
-                <span className="block text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-100 to-white leading-tight">
+              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 sm:mb-8 tracking-tight">
+                <span className="block text-gray-900 dark:text-white leading-tight font-light">
                   针法之间
                 </span>
-                <span className="block text-transparent bg-clip-text bg-gradient-to-r from-purple-300 via-pink-300 to-amber-300 mt-1 sm:mt-2 leading-tight">
+                <span className="block text-gray-900 dark:text-white mt-1 sm:mt-2 leading-tight">
                   创意无限
                 </span>
               </h1>
@@ -155,9 +155,9 @@ export default function StitchFlowHero() {
             </AnimatedText>
 
             <AnimatedText delay={1.0}>
-              <p className="text-lg sm:text-xl md:text-2xl text-gray-300 max-w-4xl mx-auto mt-6 sm:mt-8 leading-relaxed px-4 sm:px-0">
+              <p className="text-lg sm:text-xl md:text-2xl text-gray-600 dark:text-gray-300 max-w-4xl mx-auto mt-6 sm:mt-8 leading-relaxed px-4 sm:px-0">
                 将您的创意图片瞬间转化为专业刺绣文件。<br className="hidden sm:block" />
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400 block sm:inline mt-2 sm:mt-0">
+                <span className="text-gray-800 dark:text-gray-200 block sm:inline mt-2 sm:mt-0">
                   每一针每一线，都承载着匠心独运
                 </span>
               </p>
@@ -167,16 +167,15 @@ export default function StitchFlowHero() {
               <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mt-8 sm:mt-12 px-4 sm:px-0">
                 <Link
                   href="/convert"
-                  className="group relative inline-flex items-center gap-3 px-6 sm:px-8 py-3 sm:py-4 w-full sm:w-auto bg-gradient-to-r from-purple-600 to-pink-600 text-white font-semibold rounded-2xl hover:shadow-2xl hover:shadow-purple-500/25 transform hover:-translate-y-1 transition-all duration-300 justify-center sm:justify-start"
+                  className="group relative inline-flex items-center gap-3 px-6 sm:px-8 py-3 sm:py-4 w-full sm:w-auto bg-black dark:bg-white text-white dark:text-black font-medium rounded-full hover:opacity-80 transition-all duration-200 justify-center sm:justify-start"
                 >
                   <span>开始创作</span>
                   <ArrowRightIcon className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                  <div className="absolute inset-0 bg-gradient-to-r from-purple-600 to-pink-600 rounded-2xl blur-xl opacity-30 group-hover:opacity-50 transition-opacity -z-10" />
                 </Link>
                 
                 <Link
                   href="/glossary"
-                  className="inline-flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-4 w-full sm:w-auto border-2 border-gray-600 text-gray-300 font-semibold rounded-2xl hover:border-purple-500 hover:text-purple-300 transition-all duration-300 justify-center sm:justify-start"
+                  className="inline-flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-4 w-full sm:w-auto border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 font-medium rounded-full hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-200 justify-center sm:justify-start"
                 >
                   <span>了解更多</span>
                 </Link>
@@ -190,20 +189,19 @@ export default function StitchFlowHero() {
               {features.map((feature, index) => (
                 <motion.div
                   key={index}
-                  className="group relative p-6 sm:p-8 rounded-2xl sm:rounded-3xl bg-gradient-to-br from-slate-800/50 to-slate-900/50 border border-slate-700/50 backdrop-blur-sm hover:border-purple-500/30 transition-all duration-500"
+                  className="group relative p-6 sm:p-8 rounded-2xl bg-gray-50 dark:bg-gray-900/50 border border-gray-200/50 dark:border-gray-800/50 hover:bg-white dark:hover:bg-gray-800 transition-all duration-300"
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 1.6 + index * 0.2 }}
-                  whileHover={{ y: -8, scale: 1.02 }}
+                  whileHover={{ y: -4 }}
                 >
                   <div className="flex items-center gap-4 mb-4">
-                    <div className="p-3 rounded-2xl bg-gradient-to-br from-purple-600/20 to-pink-600/20 border border-purple-500/20">
-                      <feature.icon className="w-6 h-6 text-purple-300" />
+                    <div className="p-3 rounded-xl bg-gray-100 dark:bg-gray-800">
+                      <feature.icon className="w-6 h-6 text-gray-700 dark:text-gray-300" />
                     </div>
-                    <h3 className="text-xl font-semibold text-white">{feature.title}</h3>
+                    <h3 className="text-xl font-medium text-gray-900 dark:text-white">{feature.title}</h3>
                   </div>
-                  <p className="text-gray-400 leading-relaxed">{feature.description}</p>
-                  <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-600/5 to-pink-600/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                  <p className="text-gray-600 dark:text-gray-400 leading-relaxed">{feature.description}</p>
                 </motion.div>
               ))}
             </div>
@@ -220,10 +218,10 @@ export default function StitchFlowHero() {
                   animate={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.6, delay: 2.2 + index * 0.1 }}
                 >
-                  <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400 mb-1 sm:mb-2">
+                  <div className="text-3xl sm:text-4xl lg:text-5xl font-light text-gray-900 dark:text-white mb-1 sm:mb-2">
                     {stat.value}{stat.suffix}
                   </div>
-                  <div className="text-gray-400 font-medium tracking-wide text-sm sm:text-base">
+                  <div className="text-gray-500 dark:text-gray-400 font-medium tracking-wide text-sm sm:text-base">
                     {stat.label}
                   </div>
                 </motion.div>
