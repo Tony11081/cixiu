@@ -6,10 +6,10 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowRightIcon, SparklesIcon, PaintBrushIcon, CpuChipIcon } from '@heroicons/react/24/outline';
 
 const HeroStats = [
-  { label: '转换成功率', value: '99.8%', suffix: '' },
-  { label: '支持格式', value: '12', suffix: '+' },
-  { label: '用户信赖', value: '50K', suffix: '+' },
-  { label: '处理时间', value: '30', suffix: '秒' }
+  { label: 'Success Rate', value: '99.8%', suffix: '' },
+  { label: 'Formats Supported', value: '12', suffix: '+' },
+  { label: 'Happy Users', value: '50K', suffix: '+' },
+  { label: 'Processing Time', value: '30', suffix: 's' }
 ];
 
 const FloatingElements = () => {
@@ -90,18 +90,18 @@ export default function StitchFlowHero() {
   const features = [
     {
       icon: SparklesIcon,
-      title: 'AI 智能转换',
-      description: '深度学习算法，自动优化针法密度'
+      title: 'AI-Powered Conversion',
+      description: 'Deep learning algorithms automatically optimize stitch density'
     },
     {
       icon: PaintBrushIcon,
-      title: '专业品质',
-      description: '工业级标准，适配主流刺绣机型'
+      title: 'Professional Quality',
+      description: 'Industrial-grade standards compatible with all major machines'
     },
     {
       icon: CpuChipIcon,
-      title: '云端处理',
-      description: '强大算力支持，秒级完成转换'
+      title: 'Cloud Processing',
+      description: 'Powerful computing delivers results in seconds'
     }
   ];
 
@@ -135,17 +135,17 @@ export default function StitchFlowHero() {
             <AnimatedText delay={0.2}>
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gray-100 dark:bg-gray-900 border border-gray-200 dark:border-gray-800 mb-8">
                 <SparklesIcon className="w-4 h-4 text-gray-600 dark:text-gray-400" />
-                <span className="text-sm font-medium text-gray-600 dark:text-gray-300">AI 驱动的专业刺绣平台</span>
+                <span className="text-sm font-medium text-gray-600 dark:text-gray-300">AI-Powered Professional Embroidery Platform</span>
               </div>
             </AnimatedText>
 
             <AnimatedText delay={0.4}>
               <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 sm:mb-8 tracking-tight">
                 <span className="block text-gray-900 dark:text-white leading-tight font-light">
-                  针法之间
+                  Transform Ideas
                 </span>
                 <span className="block text-gray-900 dark:text-white mt-1 sm:mt-2 leading-tight">
-                  创意无限
+                  Into Stitches
                 </span>
               </h1>
             </AnimatedText>
@@ -156,9 +156,9 @@ export default function StitchFlowHero() {
 
             <AnimatedText delay={1.0}>
               <p className="text-lg sm:text-xl md:text-2xl text-gray-600 dark:text-gray-300 max-w-4xl mx-auto mt-6 sm:mt-8 leading-relaxed px-4 sm:px-0">
-                将您的创意图片瞬间转化为专业刺绣文件。<br className="hidden sm:block" />
+                Transform your creative images into professional embroidery files instantly.<br className="hidden sm:block" />
                 <span className="text-gray-800 dark:text-gray-200 block sm:inline mt-2 sm:mt-0">
-                  每一针每一线，都承载着匠心独运
+                  Every stitch crafted with precision and care
                 </span>
               </p>
             </AnimatedText>
@@ -169,7 +169,7 @@ export default function StitchFlowHero() {
                   href="/convert"
                   className="group relative inline-flex items-center gap-3 px-6 sm:px-8 py-3 sm:py-4 w-full sm:w-auto bg-black dark:bg-white text-white dark:text-black font-medium rounded-full hover:opacity-80 transition-all duration-200 justify-center sm:justify-start"
                 >
-                  <span>开始创作</span>
+                  <span>Start Converting</span>
                   <ArrowRightIcon className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </Link>
                 
@@ -177,7 +177,7 @@ export default function StitchFlowHero() {
                   href="/glossary"
                   className="inline-flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-4 w-full sm:w-auto border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 font-medium rounded-full hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-200 justify-center sm:justify-start"
                 >
-                  <span>了解更多</span>
+                  <span>Learn More</span>
                 </Link>
               </div>
             </AnimatedText>

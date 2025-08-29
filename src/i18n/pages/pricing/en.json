@@ -3,7 +3,7 @@
     "name": "pricing",
     "label": "Pricing",
     "title": "Pricing",
-    "description": "Get all features of ShipAny, Ship your AI SaaS startups fast.",
+    "description": "Transform your images into professional embroidery files with StitchFlow's flexible pricing plans.",
     "groups": [
       {
         "name": "one-time",
@@ -23,33 +23,32 @@
     "items": [
       {
         "title": "Starter",
-        "description": "Get started with your first SaaS startup.",
+        "description": "Perfect for personal projects and small businesses.",
         "features_title": "Includes",
         "features": [
-          "100 credits, valid for 1 month",
-          "NextJS boilerplate",
-          "SEO-friendly structure",
-          "Payment with Stripe",
-          "Data storage with Supabase",
-          "Google Oauth & One-Tap Login",
-          "i18n support"
+          "50 conversions per month",
+          "DST, PES, EXP formats",
+          "Basic stitch optimization",
+          "Standard processing speed",
+          "Email support",
+          "Commercial license included"
         ],
-        "interval": "one-time",
-        "amount": 9900,
-        "cn_amount": 69900,
+        "interval": "monthly",
+        "amount": 1900,
+        "cn_amount": 13900,
         "currency": "USD",
-        "price": "$99",
-        "original_price": "$199",
-        "unit": "one-time",
+        "price": "$19",
+        "original_price": "$29",
+        "unit": "month",
         "is_featured": false,
-        "tip": "Pay once. Build unlimited projects!",
+        "tip": "Great for getting started with embroidery digitizing",
         "button": {
-          "title": "Get ShipAny",
-          "url": "/#pricing",
+          "title": "Start Free Trial",
+          "url": "/convert",
           "icon": "RiFlashlightFill"
         },
         "product_id": "starter",
-        "product_name": "ShipAny Boilerplate Starter",
+        "product_name": "StitchFlow Starter Plan",
         "credits": 100,
         "valid_months": 1,
         "group": "one-time"

@@ -1,9 +1,9 @@
 {
-  "name": "sewgen-embroidery-platform",
-  "version": "2.6.0",
+  "name": "stitchflow-embroidery-platform",
+  "version": "3.0.0",
   "private": true,
-  "author": "idoubi",
-  "homepage": "https://sewgen.com",
+  "author": "StitchFlow Team",
+  "homepage": "https://stitchflow.ai",
   "scripts": {
     "dev": "cross-env NODE_NO_WARNINGS=1 next dev --turbopack",
     "build": "next build",

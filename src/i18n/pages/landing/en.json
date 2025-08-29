@@ -1,12 +1,12 @@
 {
-  "template": "sewgen-embroidery-platform",
+  "template": "stitchflow-embroidery-platform",
   "theme": "light",
   "header": {
     "brand": {
-      "title": "ShipAny",
+      "title": "StitchFlow",
       "logo": {
         "src": "/logo.png",
-        "alt": "ShipAny"
+        "alt": "StitchFlow"
       },
       "url": "/"
     },
@@ -23,12 +23,12 @@
           "icon": "RiMoneyDollarCircleLine"
         },
         {
-          "title": "Showcase",
+          "title": "Gallery",
           "url": "/showcase",
           "icon": "RiApps2Line"
         },
         {
-          "title": "Docs",
+          "title": "Help",
           "url": "/docs",
           "icon": "RiBookOpenLine"
         }
@@ -36,9 +36,9 @@
     },
     "buttons": [
       {
-        "title": "Get ShipAny",
-        "url": "https://sewgen.com",
-        "target": "_blank",
+        "title": "Start Converting",
+        "url": "/convert",
+        "target": "_self",
         "variant": "link",
         "icon": "RiArrowRightUpLine"
       }
@@ -48,28 +48,28 @@
     "show_locale": true
   },
   "hero": {
-    "title": "Ship Any AI Startups in hours, not days",
-    "highlight_text": "Ship Any",
-    "description": "ShipAny is a NextJS boilerplate for building AI SaaS startups.<br/>Ship Fast with a variety of templates and components.",
+    "title": "Transform images into professional embroidery files in seconds",
+    "highlight_text": "StitchFlow",
+    "description": "StitchFlow uses AI to convert any image into professional embroidery files.<br/>Support for DST, PES, EXP, JEF and all major formats.",
     "announcement": {
-      "label": "2025",
-      "title": "🎉 Happy New Year",
-      "url": "/pricing"
+      "label": "New",
+      "title": "🎯 AI-Powered Precision",
+      "url": "/convert"
     },
-    "tip": "🎁 50% off before 2025",
+    "tip": "✨ No software installation required",
     "buttons": [
       {
-        "title": "Get Started",
+        "title": "Start Converting",
         "icon": "RiFlashlightFill",
-        "url": "/pricing",
+        "url": "/convert",
         "target": "_self",
         "variant": "default"
       },
       {
-        "title": "Read Document",
-        "icon": "RiBookOpenLine",
-        "url": "https://docs.sewgen.com",
-        "target": "_blank",
+        "title": "View Examples",
+        "icon": "RiGalleryLine",
+        "url": "/showcase",
+        "target": "_self",
         "variant": "outline"
       }
     ],
@@ -77,7 +77,7 @@
     "show_badge": false
   },
   "branding": {
-    "title": "ShipAny is built on the shoulders of giants",
+    "title": "Powered by cutting-edge technology",
     "items": [
       {
         "title": "Next.js",
@@ -118,55 +118,55 @@
   },
   "introduce": {
     "name": "introduce",
-    "title": "What is ShipAny",
-    "label": "Introduce",
-    "description": "ShipAny is a NextJS boilerplate for building AI SaaS startups. Built in a variety of templates and components.",
+    "title": "What is StitchFlow",
+    "label": "About",
+    "description": "StitchFlow is an AI-powered embroidery digitizing platform that transforms any image into professional embroidery files.",
     "image": {
       "src": "/imgs/features/1.png"
     },
     "items": [
       {
-        "title": "Ready-to-use Templates",
-        "description": "Choose from dozens of production-ready AI SaaS templates to quickly start your project.",
-        "icon": "RiNextjsFill"
+        "title": "AI-Powered Conversion",
+        "description": "Upload any image and our AI instantly converts it to professional embroidery format.",
+        "icon": "RiSparkling2Line"
       },
       {
-        "title": "Infrastructure Setup",
-        "description": "Get instant access to scalable infrastructure with best practices built-in.",
-        "icon": "RiDatabase2Line"
+        "title": "Universal Format Support",
+        "description": "Output files compatible with all major embroidery machines and software.",
+        "icon": "RiSettings4Line"
       },
       {
-        "title": "Quick Deployment",
-        "description": "Deploy your AI SaaS application to production in hours, not days.",
-        "icon": "RiCloudyFill"
+        "title": "Instant Processing",
+        "description": "Get your embroidery files in seconds, not hours.",
+        "icon": "RiFlashlightLine"
       }
     ]
   },
   "benefit": {
     "name": "benefit",
-    "title": "Why Choose ShipAny",
+    "title": "Why Choose StitchFlow",
     "label": "Benefits",
-    "description": "Get everything you need to launch your AI startup - from ready-to-use templates to technical support.",
+    "description": "Everything you need for professional embroidery digitizing - powered by advanced AI technology.",
     "items": [
       {
-        "title": "Complete Framework",
-        "description": "Built on Next.js with authentication, payments, and AI integration - everything works out of the box.",
-        "icon": "RiNextjsFill",
+        "title": "Professional Quality",
+        "description": "AI-optimized stitch density and pathing for results that match commercial digitizing services.",
+        "icon": "RiAwardLine",
         "image": {
           "src": "/imgs/features/2.png"
         }
       },
       {
-        "title": "Rich Templates Library",
-        "description": "Choose from various AI SaaS templates to kickstart your project - chatbots, image generation, and more.",
-        "icon": "RiClapperboardAiLine",
+        "title": "Multiple Formats",
+        "description": "Export to DST, PES, EXP, JEF, and other formats compatible with Brother, Janome, Husqvarna, and more.",
+        "icon": "RiFileList3Line",
         "image": {
           "src": "/imgs/features/3.png"
         }
       },
       {
-        "title": "Technical Guidance",
-        "description": "Get dedicated support and join our developer community to ensure your successful launch.",
+        "title": "Expert Support",
+        "description": "Get help from our embroidery experts and access our comprehensive knowledge base.",
         "icon": "RiCodeFill",
         "image": {
           "src": "/imgs/features/4.png"
