@@ -464,19 +464,19 @@
         {
           "title": "X",
           "icon": "RiTwitterXFill",
-          "url": "https://x.com/stitchflow_ai",
+          "url": "https://x.com/sewgen_ai",
           "target": "_blank"
         },
         {
           "title": "Github",
           "icon": "RiGithubFill",
-          "url": "https://github.com/stitchflow",
+          "url": "https://github.com/sewgen",
           "target": "_blank"
         },
         {
           "title": "Email",
           "icon": "RiMailLine",
-          "url": "mailto:support@stitchflow.ai",
+          "url": "mailto:support@sewgen.com",
           "target": "_self"
         }
       ]

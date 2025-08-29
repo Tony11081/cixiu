@@ -120,7 +120,7 @@ export const createSoftwareApplicationData = (props: {
   publisher: {
     "@type": "Organization",
     name: "StitchFlow",
-    url: "https://stitchflow.com"
+    url: "https://sewgen.com"
   }
 });
 

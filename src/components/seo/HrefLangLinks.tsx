@@ -26,7 +26,7 @@ export default function HrefLangLinks({
   currentPath, 
   supportedLanguages = ['zh-CN', 'en'] 
 }: HrefLangLinksProps) {
-  const baseUrl = process.env.NEXT_PUBLIC_WEB_URL || 'https://stitchflow.com';
+  const baseUrl = process.env.NEXT_PUBLIC_WEB_URL || 'https://sewgen.com';
   
   // 生成hreflang链接
   const generateHrefLangLinks = (): HrefLangLink[] => {

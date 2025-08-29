@@ -2,7 +2,7 @@
   "permissions": {
     "allow": [
       "Bash(chmod:*)",
-      "WebFetch(domain:docs.shipany.ai)",
+      "WebFetch(domain:docs.sewgen.com)",
       "Bash(npm run build:*)",
       "Bash(npm install)",
       "Bash(npm install:*)",

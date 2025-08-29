@@ -130,7 +130,7 @@ ${urls.join('')}
 }
 
 export default function handler(req: NextApiRequest, res: NextApiResponse) {
-  const baseUrl = process.env.NEXT_PUBLIC_WEB_URL || 'https://stitchflow.com';
+  const baseUrl = process.env.NEXT_PUBLIC_WEB_URL || 'https://sewgen.com';
   
   res.setHeader('Content-Type', 'text/xml');
   res.setHeader('Cache-Control', 'public, max-age=86400'); // Cache for 24 hours

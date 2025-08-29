@@ -1,10 +1,10 @@
 import { NextApiRequest, NextApiResponse } from 'next';
 
 export default function handler(req: NextApiRequest, res: NextApiResponse) {
-  const baseUrl = process.env.NEXT_PUBLIC_WEB_URL || 'https://stitchflow.com';
+  const baseUrl = process.env.NEXT_PUBLIC_WEB_URL || 'https://sewgen.com';
   
   const robots = `# StitchFlow Robots.txt
-# https://stitchflow.com/robots.txt
+# https://sewgen.com/robots.txt
 
 User-agent: *
 Allow: /
@@ -92,7 +92,7 @@ User-agent: dotbot
 Disallow: /
 
 # Additional information
-# Contact: support@stitchflow.com
+# Contact: support@sewgen.com
 # Preferred crawling times: 02:00-06:00 UTC (low traffic)
 `;
 

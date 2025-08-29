@@ -1,12 +1,12 @@
 {
-  "template": "sewgen-embroidery-platform",
+  "template": "stitchflow-embroidery-platform",
   "theme": "light",
   "header": {
     "brand": {
-      "title": "ShipAny",
+      "title": "StitchFlow",
       "logo": {
         "src": "/logo.png",
-        "alt": "ShipAny"
+        "alt": "StitchFlow"
       },
       "url": "/"
     },
@@ -23,12 +23,12 @@
           "icon": "RiMoneyDollarCircleLine"
         },
         {
-          "title": "案例展示",
+          "title": "作品展示",
           "url": "/showcase",
           "icon": "RiApps2Line"
         },
         {
-          "title": "文档",
+          "title": "帮助",
           "url": "/docs",
           "icon": "RiBookOpenLine"
         }
@@ -36,9 +36,9 @@
     },
     "buttons": [
       {
-        "title": "获取 ShipAny",
-        "url": "https://sewgen.com",
-        "target": "_blank",
+        "title": "开始转换",
+        "url": "/convert",
+        "target": "_self",
         "variant": "link",
         "icon": "RiArrowRightUpLine"
       }
@@ -48,28 +48,28 @@
     "show_locale": true
   },
   "hero": {
-    "title": "几小时内快速构建 AI 创业项目，而不是几天",
-    "highlight_text": "快速构建",
-    "description": "ShipAny 是一个用于构建 AI SaaS 创业项目的 NextJS 模板。<br/>通过丰富的模板和组件快速启动。",
+    "title": "几秒钟内将图像转换为专业刺绣文件",
+    "highlight_text": "StitchFlow",
+    "description": "StitchFlow 使用 AI 将任何图像转换为专业刺绣文件。<br/>支持 DST、PES、EXP、JEF 和所有主要格式。",
     "announcement": {
-      "label": "2025",
-      "title": "🎉 新年快乐",
-      "url": "/pricing"
+      "label": "新功能",
+      "title": "🎯 AI 驱动的精准转换",
+      "url": "/convert"
     },
-    "tip": "🎁 2025年前五折优惠",
+    "tip": "✨ 无需安装软件",
     "buttons": [
       {
-        "title": "立即开始",
+        "title": "开始转换",
         "icon": "RiFlashlightFill",
-        "url": "/pricing",
+        "url": "/convert",
         "target": "_self",
         "variant": "default"
       },
       {
-        "title": "阅读文档",
-        "icon": "RiBookOpenLine",
-        "url": "https://docs.sewgen.com",
-        "target": "_blank",
+        "title": "查看示例",
+        "icon": "RiGalleryLine",
+        "url": "/showcase",
+        "target": "_self",
         "variant": "outline"
       }
     ],
@@ -77,7 +77,7 @@
     "show_badge": false
   },
   "branding": {
-    "title": "ShipAny 建立在巨人的肩膀上",
+    "title": "采用前沿技术驱动",
     "items": [
       {
         "title": "Next.js",
@@ -118,55 +118,55 @@
   },
   "introduce": {
     "name": "introduce",
-    "title": "什么是 ShipAny",
-    "label": "介绍",
-    "description": "ShipAny 是一个用于构建 AI SaaS 创业项目的 NextJS 模板，内置多种模板和组件。",
+    "title": "什么是 StitchFlow",
+    "label": "关于",
+    "description": "StitchFlow 是一个 AI 驱动的刺绣数字化平台，可将任何图像转换为专业刺绣文件。",
     "image": {
       "src": "/imgs/features/1.png"
     },
     "items": [
       {
-        "title": "即用型模板",
-        "description": "从数十个生产就绪的 AI SaaS 模板中选择，快速启动您的项目。",
-        "icon": "RiNextjsFill"
+        "title": "AI 驱动转换",
+        "description": "上传任何图像，我们的 AI 会立即将其转换为专业刺绣格式。",
+        "icon": "RiSparkling2Line"
       },
       {
-        "title": "基础设施配置",
-        "description": "立即获取内置最佳实践的可扩展基础设施。",
-        "icon": "RiDatabase2Line"
+        "title": "通用格式支持",
+        "description": "输出文件与所有主要刺绣机和软件兼容。",
+        "icon": "RiSettings4Line"
       },
       {
-        "title": "快速部署",
-        "description": "在几小时内将您的 AI SaaS 应用部署到生产环境，而不是几天。",
-        "icon": "RiCloudyFill"
+        "title": "即时处理",
+        "description": "几秒钟内获得刺绣文件，而不是几小时。",
+        "icon": "RiFlashlightLine"
       }
     ]
   },
   "benefit": {
     "name": "benefit",
-    "title": "为什么选择 ShipAny",
+    "title": "为什么选择 StitchFlow",
     "label": "优势",
-    "description": "获取启动 AI 创业所需的一切 - 从即用型模板到技术支持。",
+    "description": "专业刺绣数字化所需的一切 - 由先进的 AI 技术驱动。",
     "items": [
       {
-        "title": "完整框架",
-        "description": "基于 Next.js 构建，集成身份验证、支付和 AI 功能 - 一切开箱即用。",
-        "icon": "RiNextjsFill",
+        "title": "专业品质",
+        "description": "AI 优化的针迹密度和路径，效果媲美商业数字化服务。",
+        "icon": "RiAwardLine",
         "image": {
           "src": "/imgs/features/2.png"
         }
       },
       {
-        "title": "丰富的模板库",
-        "description": "选择各种 AI SaaS 模板来启动您的项目 - 聊天机器人、图像生成等。",
-        "icon": "RiClapperboardAiLine",
+        "title": "多种格式",
+        "description": "导出为 DST、PES、EXP、JEF 等格式，兼容兄弟、重机、胜家等品牌。",
+        "icon": "RiFileList3Line",
         "image": {
           "src": "/imgs/features/3.png"
         }
       },
       {
-        "title": "技术指导",
-        "description": "获得专门支持并加入我们的开发者社区，确保您成功启动。",
+        "title": "专家支持",
+        "description": "获得刺绣专家的帮助并访问我们的综合知识库。",
         "icon": "RiCodeFill",
         "image": {
           "src": "/imgs/features/4.png"
@@ -176,8 +176,8 @@
   },
   "usage": {
     "name": "usage",
-    "title": "如何使用 ShipAny 启动项目",
-    "description": "通过三个简单步骤启动您的 AI SaaS 创业项目：",
+    "title": "StitchFlow 工作原理",
+    "description": "通过四个简单步骤将您的图像转换为专业刺绣文件：",
     "image": {
       "src": "/imgs/features/1.png"
     },
@@ -185,29 +185,29 @@
     "text_align": "center",
     "items": [
       {
-        "title": "获取 ShipAny",
-        "description": "一次性付款购买 ShipAny。查收邮件获取代码和文档。",
+        "title": "上传图像",
+        "description": "上传任何 JPG、PNG 或 SVG 图像。我们的 AI 支持徽标、艺术作品、照片和手绘设计。",
         "image": {
           "src": "/imgs/features/5.png"
         }
       },
       {
-        "title": "开始您的项目",
-        "description": "阅读文档并克隆 ShipAny 代码。开始构建您的 AI SaaS 创业项目。",
+        "title": "AI 分析与处理",
+        "description": "我们的先进 AI 分析您的图像，识别最佳针迹模式，并计算线路路径。",
         "image": {
           "src": "/imgs/features/6.png"
         }
       },
       {
-        "title": "定制您的项目",
-        "description": "使用您的数据和内容修改模板。满足特定的 AI 功能需求。",
+        "title": "选择格式",
+        "description": "选择您的刺绣机格式（DST、PES、EXP、JEF）并自定义密度设置。",
         "image": {
           "src": "/imgs/features/7.png"
         }
       },
       {
-        "title": "部署到生产环境",
-        "description": "通过几个步骤将项目部署到生产环境，立即开始服务客户。",
+        "title": "下载并刺绣",
+        "description": "下载您的专业刺绣文件并加载到您的机器中。准备刺绣！",
         "image": {
           "src": "/imgs/features/8.png"
         }
@@ -216,116 +216,116 @@
   },
   "feature": {
     "name": "feature",
-    "title": "ShipAny 核心功能",
-    "description": "快速高效启动 AI SaaS 创业所需的一切。",
+    "title": "高级刺绣功能",
+    "description": "使用尖端 AI 技术进行专业刺绣数字化所需的一切。",
     "items": [
       {
-        "title": "Next.js 模板",
-        "description": "生产就绪的 Next.js 模板，支持 SEO 友好结构和国际化。",
-        "icon": "RiNextjsFill"
+        "title": "智能针迹优化",
+        "description": "AI 驱动的算法优化针迹密度、方向和路径以实现卓越品质。",
+        "icon": "RiSparkling2Line"
       },
       {
-        "title": "身份验证和支付",
-        "description": "集成 Google OAuth、一键登录和 Stripe 支付处理。",
-        "icon": "RiKey2Fill"
+        "title": "多格式导出",
+        "description": "导出为 DST、PES、EXP、JEF、VP3、XXX 和其他格式，适用于任何刺绣机。",
+        "icon": "RiFileList3Line"
       },
       {
-        "title": "数据基础设施",
-        "description": "内置 Supabase 集成，提供可靠和可扩展的数据存储。",
-        "icon": "RiDatabase2Line"
+        "title": "线色匹配",
+        "description": "自动线色匹配，支持主要线品牌和自定义调色板。",
+        "icon": "RiPaletteLine"
       },
       {
-        "title": "一键部署",
-        "description": "无缝部署到 Vercel 或 Cloudflare，自动化设置。",
-        "icon": "RiCloudy2Fill"
+        "title": "批量处理",
+        "description": "同时处理多个设计，提高生产工作流程效率。",
+        "icon": "RiStackLine"
       },
       {
-        "title": "业务分析",
-        "description": "集成 Google Analytics 和 Search Console 追踪增长。",
-        "icon": "RiBarChart2Line"
+        "title": "质量分析",
+        "description": "内置质量检查和针数优化，防止断线。",
+        "icon": "RiShieldCheckLine"
       },
       {
-        "title": "AI 就绪基础设施",
-        "description": "预配置 AI 集成，内置积分系统和 API 销售。",
-        "icon": "RiRobot2Line"
+        "title": "机器优化",
+        "description": "为特定刺绣机品牌和型号自定义输出设置。",
+        "icon": "RiSettings4Line"
       }
     ]
   },
   "stats": {
     "name": "stats",
     "label": "统计",
-    "title": "用户喜爱 ShipAny",
-    "description": "因为它易于使用且快速发布。",
+    "title": "受刺绣专业人士信赖",
+    "description": "成千上万的用户信任 StitchFlow 满足他们的数字化需求。",
     "icon": "FaRegHeart",
     "items": [
       {
-        "title": "信任",
-        "label": "99+",
-        "description": "客户"
+        "title": "转换处理",
+        "label": "50K+",
+        "description": "设计"
       },
       {
-        "title": "内置",
-        "label": "20+",
-        "description": "组件"
+        "title": "支持格式",
+        "label": "12+",
+        "description": "文件类型"
       },
       {
-        "title": "快速发布",
-        "label": "5",
-        "description": "分钟"
+        "title": "处理速度",
+        "label": "30",
+        "description": "秒"
       }
     ]
   },
   "testimonial": {
     "name": "testimonial",
     "label": "用户评价",
-    "title": "用户如何评价 ShipAny",
-    "description": "听听使用 ShipAny 启动 AI 创业项目的开发者和创始人怎么说。",
+    "title": "专业人士对 StitchFlow 的评价",
+    "description": "听听信任 StitchFlow 满足数字化需求的刺绣专业人士怎么说。",
     "icon": "GoThumbsup",
     "items": [
       {
-        "title": "陈大卫",
-        "label": "AIWallpaper.shop 创始人",
-        "description": "ShipAny 为我们节省了数月的开发时间。我们仅用 2 天就启动了 AI 壁纸业务，一周内就获得了第一个付费客户！",
+        "title": "张美丽",
+        "label": "定制刺绣工作室创始人",
+        "description": "StitchFlow 彻底改变了我们的工作流程。过去需要几小时的工作现在只需几分钟，质量媲美专业数字化师。我们的生产力提高了 300%！",
         "image": {
           "src": "/imgs/users/1.png"
         }
       },
       {
-        "title": "金瑞秋",
-        "label": "HeyBeauty.ai 技术总监",
-        "description": "预构建的 AI 基础设施是一个游戏规则改变者。我们无需担心架构 - 只需专注于 AI 美容技术并快速上线。",
+        "title": "李建国",
+        "label": "针艺坊生产经理",
+        "description": "AI 的准确性令人难以置信。我们每周处理 200+ 个设计，StitchFlow 可以完美处理从简单徽标到复杂艺术作品的一切。",
         "image": {
           "src": "/imgs/users/2.png"
         }
       },
       {
-        "title": "马库斯",
-        "label": "独立开发者",
-        "description": "作为独立开发者，ShipAny 给了我所需的一切 - 身份验证、支付、AI 集成和漂亮的 UI。一个周末就启动了我的 SaaS！",
+        "title": "王小雅",
+        "label": "独立刺绣艺术家",
+        "description": "作为独立艺术家，StitchFlow 给了我企业级的能力。现在我可以接更大的订单，与大型工作室竞争。真正的游戏规则改变者！",
         "image": {
           "src": "/imgs/users/3.png"
         }
       },
       {
-        "title": "索菲亚",
-        "label": "Melodisco CEO",
-        "description": "这些模板可直接用于生产且高度可定制。我们用几小时而不是几个月就建立了 AI 音乐平台。上市时间令人难以置信！",
+        "title": "陈师傅",
+        "label": "绣艺大师技术总监",
+        "description": "格式兼容性非常出色。与我们的兄弟、重机和胜家机器配合完美。再也不用为格式转换头疼了！",
         "image": {
           "src": "/imgs/users/4.png"
         }
       },
       {
-        "title": "詹姆斯",
-        "label": "GPTs.works 技术主管",
-        "description": "ShipAny 的基础设施非常稳固。我们从 0 扩展到 1 万用户都没碰后端。这是我们 AI 创业最好的投资。",
+        "title": "刘明慧",
+        "label": "工艺刺绣创始人",
+        "description": "StitchFlow 的质量一致且可靠。我们处理了数千个设计，客户每次都对专业效果赞不绝口。",
         "image": {
           "src": "/imgs/users/5.png"
         }
       },
       {
-        "title": "张安娜",
-        "label": "创业者",
-        "description": "从想法到上线只用了 3 天！ShipAny 的模板和部署工具让我们能够以令人难以置信的速度测试 AI 业务概念。",
+        "title": "赵大伟",
+        "label": "刺绣业务顾问",
+        "description": "我向所有客户推荐 StitchFlow。投资回报率立竿见影 - 数字化成本降低，周转时间更快。简直是市面上最好的解决方案。",
         "image": {
           "src": "/imgs/users/6.png"
         }
@@ -335,50 +335,50 @@
   "faq": {
     "name": "faq",
     "label": "常见问题",
-    "title": "关于 ShipAny 的常见问题",
-    "description": "还有其他问题？通过 Discord 或电子邮件联系我们。",
+    "title": "关于 StitchFlow 的常见问题",
+    "description": "还有其他问题？通过电子邮件或我们的支持系统联系我们。",
     "items": [
       {
-        "title": "ShipAny 究竟是什么，它是如何工作的？",
-        "description": "ShipAny 是一个专门为构建 AI SaaS 创业项目设计的综合性 NextJS 模板。它提供即用型模板、基础设施设置和部署工具，帮助您在几小时内而不是几天内启动 AI 业务。"
+        "title": "StitchFlow 究竟是什么，它是如何工作的？",
+        "description": "StitchFlow 是一个 AI 驱动的刺绣数字化平台，可将图像转换为专业刺绣文件。只需上传您的图像，我们的先进 AI 会分析它以创建与所有主要刺绣机兼容的优化针迹模式。"
       },
       {
-        "title": "使用 ShipAny 需要高级技术技能吗？",
-        "description": "虽然基本的编程知识会有帮助，但 ShipAny 设计得非常开发者友好。我们的模板和文档使您即使不是 AI 或云基础设施专家也能轻松入门。"
+        "title": "我需要刺绣经验才能使用 StitchFlow 吗？",
+        "description": "完全不需要！StitchFlow 专为所有人设计，从初学者到专业人士。我们的 AI 会自动处理所有复杂的数字化工作。只需上传图像并下载专业刺绣文件即可。"
       },
       {
-        "title": "我可以用 ShipAny 构建什么类型的 AI SaaS？",
-        "description": "ShipAny 支持广泛的 AI 应用，从内容生成到数据分析工具。我们的模板涵盖流行用例，如 AI 聊天机器人、内容生成器、图像处理应用等。"
+        "title": "我可以上传什么图像格式？",
+        "description": "StitchFlow 接受 JPG、PNG、SVG 和其他常见图像格式。为获得最佳效果，请使用对比度清晰的高分辨率图像。我们的 AI 适用于照片、徽标、艺术作品和手绘设计。"
       },
       {
-        "title": "使用 ShipAny 通常需要多长时间才能启动？",
-        "description": "使用 ShipAny，您可以在几小时内完成工作原型，并在几小时内完成生产就绪的应用。我们的一键部署和预配置基础设施显著缩短了传统的数月开发周期。"
+        "title": "转换图像需要多长时间？",
+        "description": "大多数转换在 30 秒内完成。颜色较多的复杂设计可能需要长达 2 分钟。我们的 AI 在云端处理您的图像，确保结果一致且快速。"
       },
       {
-        "title": "ShipAny 的基础设施包括什么？",
-        "description": "ShipAny 提供完整的基础设施栈，包括身份验证、数据库设置、API 集成、支付处理和可扩展的云部署。一切都按照行业最佳实践预先配置。"
+        "title": "支持哪些刺绣机？",
+        "description": "StitchFlow 导出所有主要格式，包括 DST、PES、EXP、JEF、VP3 和 XXX。这些格式适用于兄弟、重机、胜家、Singer、Pfaff 以及几乎所有商用和家用刺绣机。"
       },
       {
-        "title": "我可以自定义模板以匹配我的品牌吗？",
-        "description": "当然可以！所有 ShipAny 模板都完全可定制。您可以修改设计、功能和功能性以匹配您的品牌标识和特定业务需求，同时保持强大的底层基础设施。"
+        "title": "AI 处理后我可以调整设计吗？",
+        "description": "可以！StitchFlow 提供调整针迹密度、调整设计大小和修改线色的选项，然后再下载。对于高级编辑，您可以将我们的文件导入您喜欢的刺绣软件。"
       }
     ]
   },
   "cta": {
     "name": "cta",
-    "title": "启动您的第一个 AI SaaS 创业项目",
-    "description": "从这里开始，使用 ShipAny 启动。",
+    "title": "准备转换您的设计了吗？",
+    "description": "今天就开始将图像转换为专业刺绣文件。",
     "buttons": [
       {
-        "title": "获取 ShipAny",
-        "url": "https://sewgen.com",
-        "target": "_blank",
-        "icon": "GoArrowUpRight"
+        "title": "开始转换",
+        "url": "/convert",
+        "target": "_self",
+        "icon": "RiFlashlightFill"
       },
       {
-        "title": "阅读文档",
-        "url": "https://docs.sewgen.com",
-        "target": "_blank",
+        "title": "查看示例",
+        "url": "/showcase",
+        "target": "_self",
         "variant": "outline"
       }
     ]
@@ -386,19 +386,19 @@
   "footer": {
     "name": "footer",
     "brand": {
-      "title": "ShipAny",
-      "description": "ShipAny 是一个用于构建 AI SaaS 创业项目的 NextJS 模板。通过丰富的模板和组件快速启动。",
+      "title": "StitchFlow",
+      "description": "StitchFlow 是一个 AI 驱动的刺绣数字化平台。几秒钟内将任何图像转换为专业刺绣文件。",
       "logo": {
         "src": "/logo.png",
-        "alt": "ShipAny"
+        "alt": "StitchFlow"
       },
       "url": "/"
     },
-    "copyright": "© 2025 • ShipAny 保留所有权利。",
+    "copyright": "© 2025 • StitchFlow 保留所有权利。",
     "nav": {
       "items": [
         {
-          "title": "关于",
+          "title": "产品",
           "children": [
             {
               "title": "功能特点",
@@ -406,13 +406,13 @@
               "target": "_self"
             },
             {
-              "title": "案例展示",
-              "url": "/#showcase",
+              "title": "示例",
+              "url": "/showcase",
               "target": "_self"
             },
             {
               "title": "定价",
-              "url": "/#pricing",
+              "url": "/pricing",
               "target": "_self"
             }
           ]
@@ -421,39 +421,39 @@
           "title": "资源",
           "children": [
             {
-              "title": "文档",
-              "url": "https://docs.sewgen.com",
-              "target": "_blank"
+              "title": "帮助中心",
+              "url": "/docs",
+              "target": "_self"
             },
             {
-              "title": "组件",
-              "url": "https://sewgen.com/components",
-              "target": "_blank"
+              "title": "格式指南",
+              "url": "/docs/formats",
+              "target": "_self"
             },
             {
-              "title": "模板",
-              "url": "https://sewgen.com/templates",
-              "target": "_blank"
+              "title": "API 文档",
+              "url": "/docs/api",
+              "target": "_self"
             }
           ]
         },
         {
-          "title": "友情链接",
+          "title": "公司",
           "children": [
             {
-              "title": "ThinkAny",
-              "url": "https://thinkany.ai",
-              "target": "_blank"
+              "title": "关于我们",
+              "url": "/about",
+              "target": "_self"
             },
             {
-              "title": "HeyBeauty",
-              "url": "https://heybeauty.ai",
-              "target": "_blank"
+              "title": "联系我们",
+              "url": "/contact",
+              "target": "_self"
             },
             {
-              "title": "Pagen",
-              "url": "https://pagen.so",
-              "target": "_blank"
+              "title": "博客",
+              "url": "/blog",
+              "target": "_self"
             }
           ]
         }
@@ -471,12 +471,6 @@
           "title": "Github",
           "icon": "RiGithubFill",
           "url": "https://github.com/sewgen",
-          "target": "_blank"
-        },
-        {
-          "title": "Discord",
-          "icon": "RiDiscordFill",
-          "url": "https://discord.gg/HQNnrzjZQS",
           "target": "_blank"
         },
         {

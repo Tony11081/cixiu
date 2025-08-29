@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "private": true,
   "author": "StitchFlow Team",
-  "homepage": "https://stitchflow.ai",
+  "homepage": "https://sewgen.com",
   "scripts": {
     "dev": "cross-env NODE_NO_WARNINGS=1 next dev --turbopack",
     "build": "next build",

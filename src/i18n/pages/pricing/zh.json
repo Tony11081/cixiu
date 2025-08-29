@@ -3,7 +3,7 @@
     "name": "pricing",
     "label": "定价",
     "title": "定价",
-    "description": "获取 ShipAny 的所有功能，快速启动您的 AI SaaS 项目。",
+    "description": "使用 StitchFlow 的智能刺绣转换功能，将图像转换为专业刺绣文件。",
     "groups": [
       {
         "name": "one-time",
